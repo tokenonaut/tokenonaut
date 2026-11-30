@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light dark;
+  --bg: #090e12; --text: #eff3ee; --muted: #b5c3c1; --accent: #80fac2; --line: #364240;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #f4f7f3; --text: #10231e; --muted: #4b6259; --accent: #006b4b; --line: #cbd6d0; }
+}
+* { box-sizing: border-box; }
+body { margin: auto; max-width: 1200px; padding: 0 clamp(20px,5vw,64px); background: var(--bg); color: var(--text); font: 18px/1.6 Inter,system-ui,sans-serif; }
+header, footer, nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+header, footer { padding: 20px 0; font-size: 15px; }
+header { border-bottom: 1px solid var(--line); font-weight: 650; }
+a, header b { color: var(--accent); text-underline-offset: .24em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+h1,h2 { text-wrap: balance; line-height: 1.08; letter-spacing: -.045em; }
+h1 { margin: .2em 0; font-size: clamp(48px,8vw,96px); }
+h2 { margin: 0 0 20px; font-size: clamp(30px,4vw,48px); }
+.meta { color: var(--accent); font: 14px/1.6 "IBM Plex Mono",monospace; }
+.lead { font-size: clamp(20px,2.4vw,28px); max-width: 52ch; }
+section { padding: clamp(36px,6vw,80px) 0; border-bottom: 1px solid var(--line); }
+nav { justify-content: flex-start; gap: 12px 24px; }
+nav a, header a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+.button { background: var(--accent); color: var(--bg); padding: 8px 18px; border-radius: 4px; text-decoration: none; font-weight: 700; }
+.feature { display: grid; grid-template-columns: 2fr 3fr; align-items: center; gap: 32px; }
+.feature img { width: 100%; height: auto; display: block; border-radius: 12px; }
+ul { padding: 0; margin: 0; list-style: none; }
+li { border-top: 1px solid var(--line); }
+li a { display: grid; grid-template-columns: 1fr 2.5fr auto; gap: 16px; align-items: baseline; padding: 16px 0; text-decoration: none; }
+li span, .notes p, .feature p:not(.meta) { color: var(--muted); }
+li a:hover strong { text-decoration: underline; }
+.notes p { max-width: 68ch; }
+@media (max-width: 719px) {
+  .feature { grid-template-columns: 1fr; }
+  li a { grid-template-columns: 1fr auto; gap: 0 12px; }
+  li span { grid-row: 2; }
+}
