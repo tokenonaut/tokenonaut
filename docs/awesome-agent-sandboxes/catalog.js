@@ -40,6 +40,7 @@ function matches(resource, filters, fields) {
   const query = (filters.get("q") || "").trim().toLowerCase();
   if (query && !query.split(/\s+/).every(word => (resource.name + " " + resource.description).toLowerCase().includes(word))) return false;
   if (filters.get("category") && resource.category !== filters.get("category")) return false;
+  if (filters.get("outcome") && resource.atlas_status !== filters.get("outcome")) return false;
   return fields.every(field => {
     const value = filters.get(field);
     const documented = resource.metadata[field];
@@ -48,12 +49,13 @@ function matches(resource, filters, fields) {
   });
 }
 
-function resourceCard(resource, labels) {
+function resourceCard(resource, labels, outcomes) {
   const entry = document.createElement("li");
   entry.id = "resource-" + resource.id;
   const heading = document.createElement("h3");
   heading.append(link(resource.name, resource.url));
   entry.append(element("p", resource.category), heading, element("p", resource.description));
+  if (resource.atlas_status) entry.append(element("p", "Atlas outcome: " + outcomes[resource.atlas_status]));
   const setup = resource.metadata.getting_started;
   if (setup) entry.append(link("Official setup", setup));
   else entry.append(element("p", "Official setup: Unknown"));
@@ -85,11 +87,14 @@ async function startCatalog() {
   const empty = document.querySelector("#empty-results");
   const response = await fetch("./catalog.json");
   if (!response.ok) throw new Error("Could not load catalog");
-  const {categories, facets, labels, resources} = await response.json();
+  const {atlas_outcomes, categories, facets, labels, resources} = await response.json();
+  for (const [value, label] of Object.entries(atlas_outcomes)) {
+    form.elements.outcome.add(new Option(label, value));
+  }
   populate(form.elements.category, Object.keys(categories));
   document.querySelector("#metadata-filters").append(...Object.keys(facets).map(
     field => metadataFilter(field, labels[field], facets[field])));
-  const cards = resources.map(resource => resourceCard(resource, labels));
+  const cards = resources.map(resource => resourceCard(resource, labels, atlas_outcomes));
   results.append(...cards);
   function render() {
     const filters = new FormData(form);

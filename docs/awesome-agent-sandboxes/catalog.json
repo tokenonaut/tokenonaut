@@ -1,4 +1,13 @@
 {
+  "atlas_outcomes": {
+    "executed_bounded_pass": "Scoped runtime test passed",
+    "executed_bounded_failure": "Scoped runtime test failed",
+    "blocked_current_pc_capability": "Blocked by host capabilities",
+    "source_review_only": "Source review only",
+    "not_attempted": "Execution not attempted",
+    "component_only": "Component only",
+    "setup_failure": "Setup failed"
+  },
   "categories": {
     "Agent development tools": "Frameworks and tools used to build or run agents.",
     "Container runtimes": "Runtimes that launch and isolate container workloads.",
@@ -59,6 +68,7 @@
       "url": "https://github.com/xfeldman/aegisvm",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "6 passing, 2 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-aegisvm"
     },
@@ -70,6 +80,7 @@
       "url": "https://github.com/aerol-ai/microvm",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "6 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-aerolvm"
     },
@@ -81,6 +92,7 @@
       "url": "https://github.com/agent-substrate/substrate",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-substrate"
     },
@@ -92,6 +104,7 @@
       "url": "https://github.com/archie-judd/agent-sandbox.nix",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agent-sandbox-nix"
     },
@@ -103,6 +116,7 @@
       "url": "https://github.com/agent-sandbox/agent-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 1 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agent-sandbox-platform"
     },
@@ -114,6 +128,7 @@
       "url": "https://github.com/karuboniru/agent-vm",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agent-vm-karuboniru"
     },
@@ -125,6 +140,7 @@
       "url": "https://github.com/kvcache-ai/AgentENV",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "8 passing, 2 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agentenv"
     },
@@ -136,6 +152,7 @@
       "url": "https://github.com/tursodatabase/agentfs",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agentfs"
     },
@@ -147,6 +164,7 @@
       "url": "https://github.com/sarthak30/agentsafe",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "component_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agentsafe"
     },
@@ -158,6 +176,7 @@
       "url": "https://github.com/agentscope-ai/agentscope-runtime",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agentscope-runtime"
     },
@@ -169,6 +188,7 @@
       "url": "https://github.com/agent-infra/sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-aio-sandbox"
     },
@@ -180,6 +200,7 @@
       "url": "https://github.com/ashishb/amazing-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-amazing-sandbox"
     },
@@ -191,6 +212,7 @@
       "url": "https://github.com/anthropics/sandbox-runtime",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-anthropic-sandbox-runtime"
     },
@@ -202,6 +224,7 @@
       "url": "https://learn.microsoft.com/windows/win32/secauthz/appcontainer-isolation",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-appcontainer-lpac"
     },
@@ -213,6 +236,7 @@
       "url": "https://github.com/apple/container",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-apple-container"
     },
@@ -224,6 +248,7 @@
       "url": "https://github.com/apple/containerization",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-apple-containerization"
     },
@@ -235,6 +260,7 @@
       "url": "https://github.com/abshkbh/arrakis",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-arrakis"
     },
@@ -246,6 +272,7 @@
       "url": "https://github.com/avkcode/firecracker-sandbox",
       "availability": "Availability unverified",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-avkcode-firecracker-sandbox"
     },
@@ -257,6 +284,7 @@
       "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-interpreter-tool.html",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-aws-agentcore-code-interpreter"
     },
@@ -268,6 +296,7 @@
       "url": "https://github.com/ayush6624/sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 2 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-ayush-sandbox"
     },
@@ -279,6 +308,7 @@
       "url": "https://github.com/banksean/sand",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-banksean-sand"
     },
@@ -290,6 +320,7 @@
       "url": "https://github.com/Bulkin/bbag",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-bbag"
     },
@@ -301,6 +332,7 @@
       "url": "https://github.com/beam-cloud/beta9",
       "availability": "HTTP 404 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-beam-beta9"
     },
@@ -312,6 +344,7 @@
       "url": "https://docs.blaxel.ai/Sandboxes/Overview",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-blaxel"
     },
@@ -323,6 +356,7 @@
       "url": "https://github.com/akshayaggarwal99/boxed",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-boxed"
     },
@@ -334,6 +368,7 @@
       "url": "https://github.com/boxlite-ai/boxlite",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "7 passing, 1 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-boxlite"
     },
@@ -345,6 +380,7 @@
       "url": "https://github.com/containers/bubblewrap",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Local tool"
@@ -377,6 +413,7 @@
       "url": "https://github.com/ashishgituser/bunkervm",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-bunkervm"
     },
@@ -388,6 +425,7 @@
       "url": "https://github.com/butter-dot-dev/bvisor",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 1 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-bvisor"
     },
@@ -399,6 +437,7 @@
       "url": "https://github.com/pacificsky/cage",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cage"
     },
@@ -410,6 +449,7 @@
       "url": "https://github.com/nikvdp/cco",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cco"
     },
@@ -421,6 +461,7 @@
       "url": "https://github.com/CelestoAI/celesto",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-celestoai-smolvm"
     },
@@ -432,6 +473,7 @@
       "url": "https://github.com/buildkite/cleanroom",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "setup_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cleanroom-sporevm"
     },
@@ -443,6 +485,7 @@
       "url": "https://github.com/clearcontainers/runtime",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 2 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-clear-containers"
     },
@@ -454,6 +497,7 @@
       "url": "https://github.com/cloud-hypervisor/cloud-hypervisor",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cloud-hypervisor"
     },
@@ -465,6 +509,7 @@
       "url": "https://github.com/cloudflare/sandbox-sdk",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "5 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cloudflare-sandbox-sdk"
     },
@@ -476,6 +521,7 @@
       "url": "https://github.com/cocoonstack/sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cocoon-sandbox"
     },
@@ -487,6 +533,7 @@
       "url": "https://github.com/mensfeld/code-on-incus",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-code-on-incus"
     },
@@ -498,6 +545,7 @@
       "url": "https://github.com/coder/coder",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-coder"
     },
@@ -509,6 +557,7 @@
       "url": "https://github.com/instavm/coderunner",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-coderunner"
     },
@@ -520,6 +569,7 @@
       "url": "https://github.com/codesandbox/codesandbox-sdk",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-codesandbox-sdk"
     },
@@ -531,6 +581,7 @@
       "url": "https://github.com/openai/codex",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-srt-codex-helper"
     },
@@ -542,6 +593,7 @@
       "url": "https://github.com/sd2k/conch",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 1 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-conch"
     },
@@ -553,6 +605,7 @@
       "url": "https://github.com/dagger/container-use",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-container-use"
     },
@@ -564,6 +617,7 @@
       "url": "https://github.com/google/crosvm",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-crosvm"
     },
@@ -575,6 +629,7 @@
       "url": "https://github.com/gnana997/crucible",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-crucible"
     },
@@ -586,6 +641,7 @@
       "url": "https://github.com/containers/crun",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "not_attempted",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-crun"
     },
@@ -597,6 +653,7 @@
       "url": "https://github.com/containers/crun-vm",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 3 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-crun-vm"
     },
@@ -608,6 +665,7 @@
       "url": "https://github.com/TencentCloud/CubeSandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cubesandbox"
     },
@@ -619,6 +677,7 @@
       "url": "https://github.com/cvpaul/sbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 1 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cvpaul-sbox"
     },
@@ -630,6 +689,7 @@
       "url": "https://github.com/daytonaio/daytona",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-daytona-public-core"
     },
@@ -641,6 +701,7 @@
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-deepseek-local-sandbox"
     },
@@ -652,6 +713,7 @@
       "url": "https://github.com/denoland/deno",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-deno"
     },
@@ -663,6 +725,7 @@
       "url": "https://docs.deno.com/sandbox/",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-deno-sandbox"
     },
@@ -674,6 +737,7 @@
       "url": "https://github.com/loft-sh/devpod",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-devpod"
     },
@@ -685,6 +749,7 @@
       "url": "https://github.com/langgenius/dify-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "5 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-dify-sandbox"
     },
@@ -696,6 +761,7 @@
       "url": "https://docs.docker.com/offload/",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-docker-model-runner-offload"
     },
@@ -707,6 +773,7 @@
       "url": "https://docs.docker.com/ai/sandboxes/",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-docker-sandboxes"
     },
@@ -718,6 +785,7 @@
       "url": "https://github.com/BitMiracle-AI/Dormice",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-dormice"
     },
@@ -729,6 +797,7 @@
       "url": "https://github.com/e2b-dev/runtime",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-e2b-embed"
     },
@@ -740,6 +809,7 @@
       "url": "https://github.com/eordano/sandboxed-agents",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-eordano-sandboxed-agents"
     },
@@ -751,6 +821,7 @@
       "url": "https://github.com/evelandhq/sandbox-bwrap",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 1 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-eveland-bwrap"
     },
@@ -762,6 +833,7 @@
       "url": "https://github.com/extism/extism",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "7 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Embedded"
@@ -789,6 +861,7 @@
       "url": "https://github.com/faern/agent-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-faern-agent-sandbox"
     },
@@ -800,6 +873,7 @@
       "url": "https://github.com/use-tusk/fence",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 1 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-fence"
     },
@@ -811,6 +885,7 @@
       "url": "https://github.com/firecracker-microvm/firecracker-containerd",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-firecracker-containerd"
     },
@@ -822,6 +897,7 @@
       "url": "https://github.com/firecracker-microvm/firecracker-go-sdk",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-firecracker-go-sdk"
     },
@@ -833,6 +909,7 @@
       "url": "https://github.com/firecracker-microvm/firecracker",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 1 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-firecracker-raw"
     },
@@ -844,6 +921,7 @@
       "url": "https://github.com/netblue30/firejail",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 1 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-firejail"
     },
@@ -855,6 +933,7 @@
       "url": "https://github.com/liquidmetal-dev/flintlock",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-flintlock"
     },
@@ -866,6 +945,7 @@
       "url": "https://docs.sprites.dev/",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-fly-sprites"
     },
@@ -877,6 +957,7 @@
       "url": "https://github.com/deeplethe/forkd",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-forkd"
     },
@@ -888,6 +969,7 @@
       "url": "https://github.com/gbrindisi/agentbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-gbrindisi-agentbox"
     },
@@ -899,6 +981,7 @@
       "url": "https://github.com/criyle/go-judge",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-go-judge"
     },
@@ -910,6 +993,7 @@
       "url": "https://github.com/earendil-works/gondolin",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-gondolin"
     },
@@ -921,6 +1005,7 @@
       "url": "https://github.com/gramineproject/gramine",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-gramine"
     },
@@ -932,6 +1017,7 @@
       "url": "https://github.com/greyhavenhq/greywall",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 2 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-greywall"
     },
@@ -943,6 +1029,7 @@
       "url": "https://github.com/google/gvisor",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {
         "deployment": [
           "Self-hosted"
@@ -975,6 +1062,7 @@
       "url": "https://github.com/microsoft/hcsshim",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hcs-runhcs"
     },
@@ -986,6 +1074,7 @@
       "url": "https://github.com/casualjim/heimdall-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-heimdall-sandbox"
     },
@@ -997,6 +1086,7 @@
       "url": "https://github.com/hhtpcd/firecracker-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hhtpcd-firecracker-sandbox"
     },
@@ -1008,6 +1098,7 @@
       "url": "https://hopx.ai/",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hopx"
     },
@@ -1019,6 +1110,7 @@
       "url": "https://github.com/hullwork/sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "setup_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hullwork-sandbox"
     },
@@ -1030,6 +1122,7 @@
       "url": "https://learn.microsoft.com/windows-server/virtualization/hyper-v/",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hyper-v"
     },
@@ -1041,6 +1134,7 @@
       "url": "https://github.com/hyperlight-dev/hyperlight",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "component_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hyperlight"
     },
@@ -1052,6 +1146,7 @@
       "url": "https://github.com/hyperlight-dev/hyperlight-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hyperlight-sandbox"
     },
@@ -1063,6 +1158,7 @@
       "url": "https://github.com/weaveworks/ignite",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 1 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-ignite"
     },
@@ -1074,6 +1170,7 @@
       "url": "https://github.com/inclavare-containers/inclavare-containers",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-inclavare-containers"
     },
@@ -1085,6 +1182,7 @@
       "url": "https://github.com/lxc/incus",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "5 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-incus"
     },
@@ -1096,6 +1194,7 @@
       "url": "https://github.com/IronSecCo/ironclaw",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-ironclaw"
     },
@@ -1107,6 +1206,7 @@
       "url": "https://github.com/landlock-lsm/island",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-island"
     },
@@ -1118,6 +1218,7 @@
       "url": "https://github.com/can1357/isobox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-isobox"
     },
@@ -1129,6 +1230,7 @@
       "url": "https://github.com/ioi/isolate",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-isolate"
     },
@@ -1140,6 +1242,7 @@
       "url": "https://github.com/laverdet/isolated-vm",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-isolated-vm"
     },
@@ -1151,6 +1254,7 @@
       "url": "https://github.com/judge0/judge0",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Self-hosted"
@@ -1183,6 +1287,7 @@
       "url": "https://github.com/katakate/k7",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "component_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-k7"
     },
@@ -1194,6 +1299,7 @@
       "url": "https://github.com/kata-containers/kata-containers",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Self-hosted"
@@ -1227,6 +1333,7 @@
       "url": "https://github.com/Kiln-AI/Kilntainers",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "5 passing, 2 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-kilntainers"
     },
@@ -1238,6 +1345,7 @@
       "url": "https://www.koyeb.com/docs/sandboxes",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-koyeb-sandboxes"
     },
@@ -1249,6 +1357,7 @@
       "url": "https://github.com/containers/crun/blob/main/krun.1.md",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "not_attempted",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-krun"
     },
@@ -1260,6 +1369,7 @@
       "url": "https://github.com/libkrun/krunvm",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-krunvm"
     },
@@ -1271,6 +1381,7 @@
       "url": "https://github.com/libkrun/libkrun",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-libkrun"
     },
@@ -1282,6 +1393,7 @@
       "url": "https://github.com/libkrun/libkrunfw",
       "availability": "Availability unverified",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "component_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-libkrunfw"
     },
@@ -1293,6 +1405,7 @@
       "url": "https://github.com/lima-vm/lima",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-lima"
     },
@@ -1304,6 +1417,7 @@
       "url": "https://github.com/lxc/lxc",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-lxc"
     },
@@ -1315,6 +1429,7 @@
       "url": "https://github.com/jingkaihe/matchlock",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-matchlock"
     },
@@ -1326,6 +1441,7 @@
       "url": "https://github.com/mattolson/agent-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-mattolson-agent-sandbox"
     },
@@ -1337,6 +1453,7 @@
       "url": "https://github.com/hqarroum/microbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-microbox"
     },
@@ -1348,6 +1465,7 @@
       "url": "https://github.com/superradcompany/microsandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-microsandbox"
     },
@@ -1359,6 +1477,7 @@
       "url": "https://github.com/microsoft/mxc",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-microsoft-mxc"
     },
@@ -1370,6 +1489,7 @@
       "url": "https://github.com/google/minijail",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-minijail"
     },
@@ -1381,6 +1501,7 @@
       "url": "https://github.com/gominimal/minimal",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-minimal"
     },
@@ -1392,6 +1513,7 @@
       "url": "https://github.com/mitos-run/mitos",
       "availability": "HTTP 404 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-mitos"
     },
@@ -1403,6 +1525,7 @@
       "url": "https://modal.com/docs/guide/sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-modal"
     },
@@ -1414,6 +1537,7 @@
       "url": "https://github.com/pydantic/monty",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "5 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-monty"
     },
@@ -1425,6 +1549,7 @@
       "url": "https://github.com/nabla-containers/runnc",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nabla-containers"
     },
@@ -1436,6 +1561,7 @@
       "url": "https://github.com/ashishgituser/nervos",
       "availability": "HTTP 404 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nervos"
     },
@@ -1447,6 +1573,7 @@
       "url": "https://github.com/angristan/netclode",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 3 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-netclode"
     },
@@ -1458,6 +1585,7 @@
       "url": "https://github.com/hamidr/nixcage",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "5 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nixcage"
     },
@@ -1469,6 +1597,7 @@
       "url": "https://github.com/nodejs/node",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-node-permission-model"
     },
@@ -1480,6 +1609,7 @@
       "url": "https://github.com/nolabs-ai/nono",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Local tool"
@@ -1513,6 +1643,7 @@
       "url": "https://northflank.com/product/sandboxes",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-northflank"
     },
@@ -1524,6 +1655,7 @@
       "url": "https://github.com/google/nsjail",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nsjail"
     },
@@ -1535,6 +1667,7 @@
       "url": "https://github.com/NVIDIA/OpenShell",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nvidia-openshell"
     },
@@ -1546,6 +1679,7 @@
       "url": "https://github.com/occlum/occlum",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-occlum"
     },
@@ -1557,6 +1691,7 @@
       "url": "https://github.com/onorbumbum/sand",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-onorbumbum-sand"
     },
@@ -1568,6 +1703,7 @@
       "url": "https://github.com/openinterpreter/openinterpreter",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Local tool"
@@ -1591,6 +1727,7 @@
       "url": "https://github.com/OpenHands/OpenHands",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-openhands"
     },
@@ -1602,6 +1739,7 @@
       "url": "https://github.com/openkruise/agents",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-openkruise-agents"
     },
@@ -1613,6 +1751,7 @@
       "url": "https://github.com/opensandbox-group/OpenSandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Self-hosted"
@@ -1647,6 +1786,7 @@
       "url": "https://github.com/obra/packnplay",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-packnplay"
     },
@@ -1658,6 +1798,7 @@
       "url": "https://github.com/pandastack-io/pandastack-ai",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-pandastack"
     },
@@ -1669,6 +1810,7 @@
       "url": "https://github.com/valentinradu/pent",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-pent"
     },
@@ -1680,6 +1822,7 @@
       "url": "https://github.com/engineer-man/piston",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Self-hosted"
@@ -1713,6 +1856,7 @@
       "url": "https://github.com/containers/podman",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-podman"
     },
@@ -1724,6 +1868,7 @@
       "url": "https://github.com/proot-me/PRoot",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 1 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-proot"
     },
@@ -1735,6 +1880,7 @@
       "url": "https://github.com/pyodide/pyodide",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 1 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-pyodide"
     },
@@ -1746,6 +1892,7 @@
       "url": "https://github.com/pypy/pypy",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-pysandbox-pypy-sandbox"
     },
@@ -1757,6 +1904,7 @@
       "url": "https://github.com/okeso/python-firecracker",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "6 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-python-firecracker"
     },
@@ -1768,6 +1916,7 @@
       "url": "https://github.com/qemu/qemu",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-qemu"
     },
@@ -1779,6 +1928,7 @@
       "url": "https://github.com/bellard/quickjs",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-quickjs"
     },
@@ -1790,6 +1940,7 @@
       "url": "https://github.com/agentscope-ai/QwenPaw",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 2 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-qwenpaw-sandbox"
     },
@@ -1801,6 +1952,7 @@
       "url": "https://github.com/rankgnar/agent-sandbox",
       "availability": "HTTP 404 on 2026-11-30",
       "coverage": "0 passing, 1 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-rankgnar-agent-sandbox"
     },
@@ -1812,6 +1964,7 @@
       "url": "https://github.com/sahilb315/runbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 1 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-runbox"
     },
@@ -1823,6 +1976,7 @@
       "url": "https://github.com/opencontainers/runc",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "not_attempted",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-runc"
     },
@@ -1834,6 +1988,7 @@
       "url": "https://www.runloop.ai/",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-runloop"
     },
@@ -1845,6 +2000,7 @@
       "url": "https://github.com/hyperhq/runv",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 4 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-runv"
     },
@@ -1856,6 +2012,7 @@
       "url": "https://github.com/hsaliak/sacre_bleu",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sacre-bleu"
     },
@@ -1867,6 +2024,7 @@
       "url": "https://github.com/sandbox0-ai/sandbox0",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "5 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandbox0"
     },
@@ -1878,6 +2036,7 @@
       "url": "https://github.com/google/sandboxed-api",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandbox2"
     },
@@ -1889,6 +2048,7 @@
       "url": "https://github.com/sandboxie-plus/Sandboxie",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandboxie-plus"
     },
@@ -1900,6 +2060,7 @@
       "url": "https://github.com/bkmashiro/Sandlock",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandlock-bkmashiro"
     },
@@ -1911,6 +2072,7 @@
       "url": "https://github.com/multikernel/sandlock",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandlock-multikernel"
     },
@@ -1922,6 +2084,7 @@
       "url": "https://github.com/Weftsh/sandy",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandy"
     },
@@ -1933,6 +2096,7 @@
       "url": "https://github.com/qweeze/sbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sbox"
     },
@@ -1944,6 +2108,7 @@
       "url": "https://github.com/imbue-ai/sculptor",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sculptor"
     },
@@ -1955,6 +2120,7 @@
       "url": "https://github.com/colony-2/shai",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-shai"
     },
@@ -1966,6 +2132,7 @@
       "url": "https://github.com/superhq-ai/shuru",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "6 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-shuru"
     },
@@ -1977,6 +2144,7 @@
       "url": "https://github.com/kubernetes-sigs/agent-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Self-hosted"
@@ -2008,6 +2176,7 @@
       "url": "https://github.com/slok/sbx",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "not_attempted",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-slok-sbx"
     },
@@ -2019,6 +2188,7 @@
       "url": "https://github.com/smol-machines/smolvm",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-smolvm-smol-machines"
     },
@@ -2030,6 +2200,7 @@
       "url": "https://github.com/itsthestranger/strangeClaw",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-strangeclaw"
     },
@@ -2041,6 +2212,7 @@
       "url": "https://github.com/SWE-agent/SWE-agent",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-swe-agent"
     },
@@ -2052,6 +2224,7 @@
       "url": "https://github.com/SWE-agent/SWE-ReX",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-swe-rex"
     },
@@ -2063,6 +2236,7 @@
       "url": "https://git.sr.ht/~alip/syd",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-syd"
     },
@@ -2074,6 +2248,7 @@
       "url": "https://github.com/nestybox/sysbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "not_attempted",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sysbox"
     },
@@ -2085,6 +2260,7 @@
       "url": "https://github.com/systemd/systemd",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 1 failing records",
+      "atlas_status": "executed_bounded_failure",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-systemd-run-nspawn"
     },
@@ -2096,6 +2272,7 @@
       "url": "https://github.com/openai/tart",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-tart"
     },
@@ -2107,6 +2284,7 @@
       "url": "https://github.com/thomaspeklak/agent-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "1 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-thomaspeklak-agent-sandbox"
     },
@@ -2118,6 +2296,7 @@
       "url": "https://github.com/torkbot/sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-torkbot-sandbox"
     },
@@ -2129,6 +2308,7 @@
       "url": "https://github.com/lightbearco/tupper",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-tupper"
     },
@@ -2140,6 +2320,7 @@
       "url": "https://github.com/unikraft/kraftkit",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "6 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-unikraft-kraftkit"
     },
@@ -2151,6 +2332,7 @@
       "url": "https://github.com/urunc-dev/urunc",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "4 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-urunc"
     },
@@ -2162,6 +2344,7 @@
       "url": "https://github.com/utmapp/UTM",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-utm"
     },
@@ -2173,6 +2356,7 @@
       "url": "https://vercel.com/docs/vercel-sandbox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "source_review_only",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-vercel-sandbox"
     },
@@ -2184,6 +2368,7 @@
       "url": "https://github.com/jgbrwn/vibebin",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "7 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-vibebin"
     },
@@ -2195,6 +2380,7 @@
       "url": "https://github.com/patriksimek/vm2",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "2 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-vm2"
     },
@@ -2206,6 +2392,7 @@
       "url": "https://github.com/WasmEdge/WasmEdge",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "7 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-wasmedge"
     },
@@ -2217,6 +2404,7 @@
       "url": "https://github.com/wasmerio/wasmer",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "8 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-wasmer"
     },
@@ -2228,6 +2416,7 @@
       "url": "https://github.com/bytecodealliance/wasmtime",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "7 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {
         "deployment": [
           "Embedded",
@@ -2258,6 +2447,7 @@
       "url": "https://learn.microsoft.com/windows/security/application-security/application-isolation/windows-sandbox/",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "blocked_current_pc_capability",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-windows-sandbox"
     },
@@ -2269,6 +2459,7 @@
       "url": "https://github.com/mv37-org/workdir",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "not_attempted",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-workdir"
     },
@@ -2280,6 +2471,7 @@
       "url": "https://github.com/cloudflare/workerd",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-workerd"
     },
@@ -2291,6 +2483,7 @@
       "url": "https://github.com/finbarr/yolobox",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "3 passing, 0 failing records",
+      "atlas_status": "executed_bounded_pass",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-yolobox"
     },
@@ -2302,6 +2495,7 @@
       "url": "https://github.com/youki-dev/youki",
       "availability": "HTTP 200 on 2026-11-30",
       "coverage": "0 passing, 0 failing records",
+      "atlas_status": "not_attempted",
       "metadata": {},
       "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-youki"
     }
