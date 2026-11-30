@@ -4,6 +4,7 @@ on:
     paths:
       - 'docs/awesome-agent-sandboxes/**'
       - '.github/workflows/sandbox-overview.yml'
+      - '.github/workflows/sync-sandbox-overview.yml'
 permissions:
   contents: read
 jobs:
@@ -17,6 +18,7 @@ jobs:
         working-directory: docs/awesome-agent-sandboxes
         run: |
           python3 - <<'PY'
+          import json
           from html.parser import HTMLParser
           from pathlib import Path
           from urllib.parse import urlsplit
@@ -34,6 +36,12 @@ jobs:
           Overview().feed(Path("index.html").read_text(encoding="utf-8"))
           assert Path("overview.css").stat().st_size
           assert Path("startup.png").read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
+          if Path("catalog.js").is_file():
+              dataset = json.loads(Path("catalog.json").read_text(encoding="utf-8"))
+              assert dataset["resources"]
+              for asset in ("astronaut.webp", "Inter-Variable.ttf", "IBMPlexMono-Regular.ttf",
+                            "Inter-OFL.txt", "IBMPlexMono-OFL.txt"):
+                  assert Path(asset).stat().st_size
           for url in urls:
               if not url.scheme and not url.netloc:
                   if url.path:
