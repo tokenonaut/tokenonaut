@@ -1,0 +1,2309 @@
+{
+  "categories": {
+    "Agent development tools": "Frameworks and tools used to build or run agents.",
+    "Container runtimes": "Runtimes that launch and isolate container workloads.",
+    "Execution services and orchestration": "Services and controllers that coordinate execution environments.",
+    "Historical projects": "Projects retained for historical context.",
+    "Language runtimes and WebAssembly": "Embedded language engines and WebAssembly runtimes.",
+    "Linux isolation primitives": "Kernel mechanisms and interfaces for Linux isolation.",
+    "macOS and desktop environments": "Desktop and macOS execution environments.",
+    "Managed execution services": "Hosted services that provide execution environments.",
+    "MicroVM tools": "Tools for creating or operating small virtual machines.",
+    "Process sandbox tools": "Tools that constrain individual processes or commands.",
+    "Unikernels and confidential computing": "Specialized guest systems and protected computation.",
+    "Virtualization libraries and building blocks": "Components for embedding or assembling virtualization.",
+    "Windows isolation": "Windows execution and isolation mechanisms."
+  },
+  "labels": {
+    "deployment": "Deployment",
+    "interface": "Interface",
+    "host": "Host requirements",
+    "workloads": "Workloads"
+  },
+  "facets": {
+    "deployment": [
+      "Embedded",
+      "Local tool",
+      "Managed service",
+      "Self-hosted"
+    ],
+    "interface": [
+      "CLI",
+      "HTTP API",
+      "Kubernetes API",
+      "Library",
+      "OCI runtime"
+    ],
+    "host": [
+      "Docker",
+      "Hardware virtualization",
+      "Kubernetes",
+      "Linux",
+      "Linux user namespaces",
+      "macOS"
+    ],
+    "workloads": [
+      "Code submissions",
+      "Container commands",
+      "Kubernetes sandboxes",
+      "Local commands",
+      "Wasm extensions"
+    ]
+  },
+  "resources": [
+    {
+      "id": "aegisvm",
+      "name": "AegisVM",
+      "category": "MicroVM tools",
+      "description": "Cloud Hypervisor Linux. libkrun macOS.",
+      "url": "https://github.com/xfeldman/aegisvm",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "6 passing, 2 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-aegisvm"
+    },
+    {
+      "id": "aerolvm",
+      "name": "AerolVM",
+      "category": "Execution services and orchestration",
+      "description": "Containerd/gVisor/Firecracker/WASM/V8 listed in the research sources.",
+      "url": "https://github.com/aerol-ai/microvm",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "6 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-aerolvm"
+    },
+    {
+      "id": "substrate",
+      "name": "Agent Substrate",
+      "category": "Execution services and orchestration",
+      "description": "Execution platform with a recorded gVisor backend.",
+      "url": "https://github.com/agent-substrate/substrate",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-substrate"
+    },
+    {
+      "id": "agent-sandbox-nix",
+      "name": "agent-sandbox nix",
+      "category": "Agent development tools",
+      "description": "Configures agent CLI sandboxes with Nix, using Bubblewrap on Linux and sandbox-exec on macOS.",
+      "url": "https://github.com/archie-judd/agent-sandbox.nix",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agent-sandbox-nix"
+    },
+    {
+      "id": "agent-sandbox-platform",
+      "name": "Agent-Sandbox platform",
+      "category": "Execution services and orchestration",
+      "description": "Kubernetes sandbox platform with a configurable RuntimeClass.",
+      "url": "https://github.com/agent-sandbox/agent-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agent-sandbox-platform"
+    },
+    {
+      "id": "agent-vm-karuboniru",
+      "name": "agent-vm karuboniru",
+      "category": "MicroVM tools",
+      "description": "Rootless libkrun KVM plus VMM confinement.",
+      "url": "https://github.com/karuboniru/agent-vm",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agent-vm-karuboniru"
+    },
+    {
+      "id": "agentenv",
+      "name": "AgentENV",
+      "category": "MicroVM tools",
+      "description": "Firecracker/KVM.",
+      "url": "https://github.com/kvcache-ai/AgentENV",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "8 passing, 2 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agentenv"
+    },
+    {
+      "id": "agentfs",
+      "name": "AgentFS",
+      "category": "Virtualization libraries and building blocks",
+      "description": "Filesystem layer for agent workloads.",
+      "url": "https://github.com/tursodatabase/agentfs",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agentfs"
+    },
+    {
+      "id": "agentsafe",
+      "name": "agentsafe",
+      "category": "MicroVM tools",
+      "description": "Provides microVMs for agent workloads with per-request isolation and capability policies.",
+      "url": "https://github.com/sarthak30/agentsafe",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agentsafe"
+    },
+    {
+      "id": "agentscope-runtime",
+      "name": "AgentScope Runtime",
+      "category": "Execution services and orchestration",
+      "description": "Docker/Kubernetes/provider backends.",
+      "url": "https://github.com/agentscope-ai/agentscope-runtime",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-agentscope-runtime"
+    },
+    {
+      "id": "aio-sandbox",
+      "name": "AIO Sandbox",
+      "category": "Execution services and orchestration",
+      "description": "Docker container image. runtime supplied externally.",
+      "url": "https://github.com/agent-infra/sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-aio-sandbox"
+    },
+    {
+      "id": "amazing-sandbox",
+      "name": "Amazing Sandbox",
+      "category": "Process sandbox tools",
+      "description": "Docker/bwrap/Seatbelt.",
+      "url": "https://github.com/ashishb/amazing-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-amazing-sandbox"
+    },
+    {
+      "id": "anthropic-sandbox-runtime",
+      "name": "Anthropic sandbox-runtime",
+      "category": "Process sandbox tools",
+      "description": "Bubblewrap Linux. Seatbelt macOS.",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-anthropic-sandbox-runtime"
+    },
+    {
+      "id": "appcontainer-lpac",
+      "name": "AppContainer/LPAC",
+      "category": "Windows isolation",
+      "description": "Windows token SID ACL capability boundary.",
+      "url": "https://learn.microsoft.com/windows/win32/secauthz/appcontainer-isolation",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-appcontainer-lpac"
+    },
+    {
+      "id": "apple-container",
+      "name": "Apple Container",
+      "category": "macOS and desktop environments",
+      "description": "Apple VZ Linux VM per container.",
+      "url": "https://github.com/apple/container",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-apple-container"
+    },
+    {
+      "id": "apple-containerization",
+      "name": "Apple Containerization",
+      "category": "Virtualization libraries and building blocks",
+      "description": "Swift VZ library.",
+      "url": "https://github.com/apple/containerization",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-apple-containerization"
+    },
+    {
+      "id": "arrakis",
+      "name": "Arrakis",
+      "category": "MicroVM tools",
+      "description": "Cloud Hypervisor/KVM.",
+      "url": "https://github.com/abshkbh/arrakis",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-arrakis"
+    },
+    {
+      "id": "avkcode-firecracker-sandbox",
+      "name": "avkcode firecracker-sandbox",
+      "category": "MicroVM tools",
+      "description": "Firecracker listed in the research sources. Source availability could not be confirmed on November 30, 2026.",
+      "url": "https://github.com/avkcode/firecracker-sandbox",
+      "availability": "Availability unverified",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-avkcode-firecracker-sandbox"
+    },
+    {
+      "id": "aws-agentcore-code-interpreter",
+      "name": "AWS AgentCore Code Interpreter",
+      "category": "Managed execution services",
+      "description": "AWS managed session sandbox.",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-interpreter-tool.html",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-aws-agentcore-code-interpreter"
+    },
+    {
+      "id": "ayush-sandbox",
+      "name": "ayush sandbox",
+      "category": "MicroVM tools",
+      "description": "Firecracker/KVM.",
+      "url": "https://github.com/ayush6624/sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 2 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-ayush-sandbox"
+    },
+    {
+      "id": "banksean-sand",
+      "name": "banksean sand",
+      "category": "macOS and desktop environments",
+      "description": "Apple Containerization.",
+      "url": "https://github.com/banksean/sand",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-banksean-sand"
+    },
+    {
+      "id": "bbag",
+      "name": "bbag",
+      "category": "Agent development tools",
+      "description": "Bubblewrap namespaces.",
+      "url": "https://github.com/Bulkin/bbag",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-bbag"
+    },
+    {
+      "id": "beam-beta9",
+      "name": "Beam Beta9",
+      "category": "Execution services and orchestration",
+      "description": "gVisor or runc container runtime.",
+      "url": "https://github.com/beam-cloud/beta9",
+      "availability": "HTTP 404 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-beam-beta9"
+    },
+    {
+      "id": "blaxel",
+      "name": "Blaxel",
+      "category": "Managed execution services",
+      "description": "Managed sandbox.",
+      "url": "https://docs.blaxel.ai/Sandboxes/Overview",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-blaxel"
+    },
+    {
+      "id": "boxed",
+      "name": "boxed",
+      "category": "Process sandbox tools",
+      "description": "Docker/Firecracker/WASM listed in the research sources.",
+      "url": "https://github.com/akshayaggarwal99/boxed",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-boxed"
+    },
+    {
+      "id": "boxlite",
+      "name": "BoxLite",
+      "category": "MicroVM tools",
+      "description": "KVM microVM.",
+      "url": "https://github.com/boxlite-ai/boxlite",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "7 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-boxlite"
+    },
+    {
+      "id": "bubblewrap",
+      "name": "Bubblewrap",
+      "category": "Linux isolation primitives",
+      "description": "Linux process sandbox using user, mount, PID and network namespaces.",
+      "url": "https://github.com/containers/bubblewrap",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Local tool"
+        ],
+        "interface": [
+          "CLI"
+        ],
+        "host": [
+          "Linux",
+          "Linux user namespaces"
+        ],
+        "workloads": [
+          "Local commands"
+        ],
+        "isolation": "Linux namespaces, selected by command flags",
+        "getting_started": "https://github.com/containers/bubblewrap#usage",
+        "sources": [
+          "https://github.com/containers/bubblewrap#usage"
+        ],
+        "verified_on": "2026-11-30",
+        "host_notes": "Unprivileged use requires user namespaces. The selected flags define what a process can access."
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-bubblewrap"
+    },
+    {
+      "id": "bunkervm",
+      "name": "bunkervm",
+      "category": "MicroVM tools",
+      "description": "Provides virtual-machine checkpoints for debugging and restoring agent workloads.",
+      "url": "https://github.com/ashishgituser/bunkervm",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-bunkervm"
+    },
+    {
+      "id": "bvisor",
+      "name": "bVisor",
+      "category": "Language runtimes and WebAssembly",
+      "description": "Embedded Bash implementation for agent command execution.",
+      "url": "https://github.com/butter-dot-dev/bvisor",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-bvisor"
+    },
+    {
+      "id": "cage",
+      "name": "cage",
+      "category": "Agent development tools",
+      "description": "Docker.",
+      "url": "https://github.com/pacificsky/cage",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cage"
+    },
+    {
+      "id": "cco",
+      "name": "cco",
+      "category": "Agent development tools",
+      "description": "Wraps supported coding-agent CLIs and selects a native macOS or Linux sandbox when available, with Docker as a fallback.",
+      "url": "https://github.com/nikvdp/cco",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cco"
+    },
+    {
+      "id": "celestoai-smolvm",
+      "name": "CelestoAI SmolVM",
+      "category": "MicroVM tools",
+      "description": "Firecracker/QEMU/libkrun listed in the research sources.",
+      "url": "https://github.com/CelestoAI/celesto",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-celestoai-smolvm"
+    },
+    {
+      "id": "cleanroom-sporevm",
+      "name": "Cleanroom SporeVM",
+      "category": "MicroVM tools",
+      "description": "SporeVM KVM.",
+      "url": "https://github.com/buildkite/cleanroom",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cleanroom-sporevm"
+    },
+    {
+      "id": "clear-containers",
+      "name": "Clear Containers",
+      "category": "Historical projects",
+      "description": "Historical hypervisor OCI runtime.",
+      "url": "https://github.com/clearcontainers/runtime",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 2 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-clear-containers"
+    },
+    {
+      "id": "cloud-hypervisor",
+      "name": "Cloud Hypervisor",
+      "category": "Virtualization libraries and building blocks",
+      "description": "KVM guest kernel. seccomp/Landlock VMM confinement.",
+      "url": "https://github.com/cloud-hypervisor/cloud-hypervisor",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cloud-hypervisor"
+    },
+    {
+      "id": "cloudflare-sandbox-sdk",
+      "name": "Cloudflare Sandbox SDK",
+      "category": "Managed execution services",
+      "description": "Cloudflare Containers. local Docker development.",
+      "url": "https://github.com/cloudflare/sandbox-sdk",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "5 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cloudflare-sandbox-sdk"
+    },
+    {
+      "id": "cocoon-sandbox",
+      "name": "Cocoon sandbox",
+      "category": "MicroVM tools",
+      "description": "Cloud Hypervisor/KVM.",
+      "url": "https://github.com/cocoonstack/sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cocoon-sandbox"
+    },
+    {
+      "id": "code-on-incus",
+      "name": "Code on Incus",
+      "category": "Agent development tools",
+      "description": "Runs coding agents inside a Linux system container with the project mounted as a workspace.",
+      "url": "https://github.com/mensfeld/code-on-incus",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-code-on-incus"
+    },
+    {
+      "id": "coder",
+      "name": "Coder",
+      "category": "macOS and desktop environments",
+      "description": "Template-selected Docker/Kubernetes/VM.",
+      "url": "https://github.com/coder/coder",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-coder"
+    },
+    {
+      "id": "coderunner",
+      "name": "coderunner",
+      "category": "Process sandbox tools",
+      "description": "Runs agent code in a local sandbox with configurable host mounts and network access.",
+      "url": "https://github.com/instavm/coderunner",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-coderunner"
+    },
+    {
+      "id": "codesandbox-sdk",
+      "name": "CodeSandbox SDK",
+      "category": "Managed execution services",
+      "description": "Managed VM environment.",
+      "url": "https://github.com/codesandbox/codesandbox-sdk",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-codesandbox-sdk"
+    },
+    {
+      "id": "srt-codex-helper",
+      "name": "Codex sandbox helper",
+      "category": "Process sandbox tools",
+      "description": "Bubblewrap/seccomp Linux. Windows token/AppContainer variants.",
+      "url": "https://github.com/openai/codex",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-srt-codex-helper"
+    },
+    {
+      "id": "conch",
+      "name": "conch",
+      "category": "Language runtimes and WebAssembly",
+      "description": "Runs a Bash-compatible shell in a WebAssembly sandbox using Wasmtime.",
+      "url": "https://github.com/sd2k/conch",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-conch"
+    },
+    {
+      "id": "container-use",
+      "name": "Container Use",
+      "category": "Agent development tools",
+      "description": "Dagger container backend.",
+      "url": "https://github.com/dagger/container-use",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-container-use"
+    },
+    {
+      "id": "crosvm",
+      "name": "crosvm",
+      "category": "Virtualization libraries and building blocks",
+      "description": "KVM. per-device sandboxing.",
+      "url": "https://github.com/google/crosvm",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-crosvm"
+    },
+    {
+      "id": "crucible",
+      "name": "Crucible",
+      "category": "MicroVM tools",
+      "description": "Firecracker/KVM.",
+      "url": "https://github.com/gnana997/crucible",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-crucible"
+    },
+    {
+      "id": "crun",
+      "name": "crun",
+      "category": "Container runtimes",
+      "description": "Linux namespaces/seccomp/cgroups.",
+      "url": "https://github.com/containers/crun",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-crun"
+    },
+    {
+      "id": "crun-vm",
+      "name": "crun-vm",
+      "category": "Container runtimes",
+      "description": "QEMU/KVM OCI VM.",
+      "url": "https://github.com/containers/crun-vm",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 3 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-crun-vm"
+    },
+    {
+      "id": "cubesandbox",
+      "name": "CubeSandbox",
+      "category": "MicroVM tools",
+      "description": "RustVMM/KVM guest kernel.",
+      "url": "https://github.com/TencentCloud/CubeSandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cubesandbox"
+    },
+    {
+      "id": "cvpaul-sbox",
+      "name": "cvpaul sbox",
+      "category": "Linux isolation primitives",
+      "description": "Launches local agent processes with explicitly mounted paths.",
+      "url": "https://github.com/cvpaul/sbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-cvpaul-sbox"
+    },
+    {
+      "id": "daytona-public-core",
+      "name": "Daytona public core",
+      "category": "Execution services and orchestration",
+      "description": "Container execution in the historical public core reviewed for this study.",
+      "url": "https://github.com/daytonaio/daytona",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-daytona-public-core"
+    },
+    {
+      "id": "deepseek-local-sandbox",
+      "name": "DeepSeek local sandbox",
+      "category": "Agent development tools",
+      "description": "Bubblewrap/Landlock/Windows restricted child.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-deepseek-local-sandbox"
+    },
+    {
+      "id": "deno",
+      "name": "Deno",
+      "category": "Language runtimes and WebAssembly",
+      "description": "JS permission model, subprocess if explicitly granted.",
+      "url": "https://github.com/denoland/deno",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-deno"
+    },
+    {
+      "id": "deno-sandbox",
+      "name": "Deno Sandbox",
+      "category": "Managed execution services",
+      "description": "Managed microVM.",
+      "url": "https://docs.deno.com/sandbox/",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-deno-sandbox"
+    },
+    {
+      "id": "devpod",
+      "name": "DevPod",
+      "category": "macOS and desktop environments",
+      "description": "Provider Docker/SSH/Kubernetes.",
+      "url": "https://github.com/loft-sh/devpod",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-devpod"
+    },
+    {
+      "id": "dify-sandbox",
+      "name": "Dify sandbox",
+      "category": "Process sandbox tools",
+      "description": "Linux seccomp/process sandbox.",
+      "url": "https://github.com/langgenius/dify-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "5 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-dify-sandbox"
+    },
+    {
+      "id": "docker-model-runner-offload",
+      "name": "Docker Model Runner/Offload",
+      "category": "Managed execution services",
+      "description": "Managed remote engine.",
+      "url": "https://docs.docker.com/offload/",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-docker-model-runner-offload"
+    },
+    {
+      "id": "docker-sandboxes",
+      "name": "Docker Sandboxes",
+      "category": "Execution services and orchestration",
+      "description": "Docker-managed microVM backend version-dependent.",
+      "url": "https://docs.docker.com/ai/sandboxes/",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-docker-sandboxes"
+    },
+    {
+      "id": "dormice",
+      "name": "Dormice",
+      "category": "Execution services and orchestration",
+      "description": "Docker plus gVisor.",
+      "url": "https://github.com/BitMiracle-AI/Dormice",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-dormice"
+    },
+    {
+      "id": "e2b-embed",
+      "name": "E2B Embed",
+      "category": "Execution services and orchestration",
+      "description": "Firecracker KVM.",
+      "url": "https://github.com/e2b-dev/runtime",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-e2b-embed"
+    },
+    {
+      "id": "eordano-sandboxed-agents",
+      "name": "eordano sandboxed agents",
+      "category": "Agent development tools",
+      "description": "gVisor/bwrap/microvm.nix/Seatbelt.",
+      "url": "https://github.com/eordano/sandboxed-agents",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-eordano-sandboxed-agents"
+    },
+    {
+      "id": "eveland-bwrap",
+      "name": "eveland bwrap",
+      "category": "Agent development tools",
+      "description": "Bubblewrap namespaces.",
+      "url": "https://github.com/evelandhq/sandbox-bwrap",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-eveland-bwrap"
+    },
+    {
+      "id": "extism",
+      "name": "Extism",
+      "category": "Language runtimes and WebAssembly",
+      "description": "WebAssembly plugin runtime for embedding extensions.",
+      "url": "https://github.com/extism/extism",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "7 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Embedded"
+        ],
+        "interface": [
+          "Library"
+        ],
+        "workloads": [
+          "Wasm extensions"
+        ],
+        "isolation": "WebAssembly plugins with host-provided capabilities",
+        "getting_started": "https://github.com/extism/extism#run-webassembly-in-your-app",
+        "sources": [
+          "https://github.com/extism/extism#run-webassembly-in-your-app"
+        ],
+        "verified_on": "2026-11-30"
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-extism"
+    },
+    {
+      "id": "faern-agent-sandbox",
+      "name": "faern agent-sandbox",
+      "category": "Agent development tools",
+      "description": "Rootless Podman keep-id.",
+      "url": "https://github.com/faern/agent-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-faern-agent-sandbox"
+    },
+    {
+      "id": "fence",
+      "name": "Fence",
+      "category": "Process sandbox tools",
+      "description": "Wraps commands with configurable filesystem rules and blocks network access by default.",
+      "url": "https://github.com/use-tusk/fence",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-fence"
+    },
+    {
+      "id": "firecracker-containerd",
+      "name": "Firecracker containerd",
+      "category": "Container runtimes",
+      "description": "Firecracker/KVM via containerd.",
+      "url": "https://github.com/firecracker-microvm/firecracker-containerd",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-firecracker-containerd"
+    },
+    {
+      "id": "firecracker-go-sdk",
+      "name": "firecracker Go SDK",
+      "category": "Virtualization libraries and building blocks",
+      "description": "Firecracker client library.",
+      "url": "https://github.com/firecracker-microvm/firecracker-go-sdk",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-firecracker-go-sdk"
+    },
+    {
+      "id": "firecracker-raw",
+      "name": "Firecracker raw",
+      "category": "Virtualization libraries and building blocks",
+      "description": "KVM virtual machine monitor for running microVM workloads.",
+      "url": "https://github.com/firecracker-microvm/firecracker",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-firecracker-raw"
+    },
+    {
+      "id": "firejail",
+      "name": "Firejail",
+      "category": "Linux isolation primitives",
+      "description": "Namespaces/seccomp/capabilities. shared kernel.",
+      "url": "https://github.com/netblue30/firejail",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-firejail"
+    },
+    {
+      "id": "flintlock",
+      "name": "flintlock",
+      "category": "MicroVM tools",
+      "description": "Firecracker/KVM lifecycle.",
+      "url": "https://github.com/liquidmetal-dev/flintlock",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-flintlock"
+    },
+    {
+      "id": "fly-sprites",
+      "name": "Fly Sprites",
+      "category": "Managed execution services",
+      "description": "Managed Firecracker service.",
+      "url": "https://docs.sprites.dev/",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-fly-sprites"
+    },
+    {
+      "id": "forkd",
+      "name": "forkd",
+      "category": "MicroVM tools",
+      "description": "Firecracker/KVM.",
+      "url": "https://github.com/deeplethe/forkd",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-forkd"
+    },
+    {
+      "id": "gbrindisi-agentbox",
+      "name": "gbrindisi agentbox",
+      "category": "Agent development tools",
+      "description": "Container privilege dropping.",
+      "url": "https://github.com/gbrindisi/agentbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-gbrindisi-agentbox"
+    },
+    {
+      "id": "go-judge",
+      "name": "go-judge",
+      "category": "Process sandbox tools",
+      "description": "Linux namespaces/cgroups/seccomp.",
+      "url": "https://github.com/criyle/go-judge",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-go-judge"
+    },
+    {
+      "id": "gondolin",
+      "name": "Gondolin",
+      "category": "MicroVM tools",
+      "description": "QEMU microVM.",
+      "url": "https://github.com/earendil-works/gondolin",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-gondolin"
+    },
+    {
+      "id": "gramine",
+      "name": "Gramine",
+      "category": "Unikernels and confidential computing",
+      "description": "SGX library OS or direct mode.",
+      "url": "https://github.com/gramineproject/gramine",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-gramine"
+    },
+    {
+      "id": "greywall",
+      "name": "Greywall",
+      "category": "Process sandbox tools",
+      "description": "Wraps coding-agent processes on Linux and macOS with configurable filesystem, network, and system-call restrictions.",
+      "url": "https://github.com/greyhavenhq/greywall",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 2 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-greywall"
+    },
+    {
+      "id": "gvisor",
+      "name": "gVisor",
+      "category": "Container runtimes",
+      "description": "Userspace kernel for isolating container workloads.",
+      "url": "https://github.com/google/gvisor",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Self-hosted"
+        ],
+        "interface": [
+          "OCI runtime"
+        ],
+        "host": [
+          "Linux"
+        ],
+        "workloads": [
+          "Container commands"
+        ],
+        "isolation": "Userspace application kernel",
+        "getting_started": "https://gvisor.dev/docs/user_guide/install/",
+        "sources": [
+          "https://gvisor.dev/docs/user_guide/install/",
+          "https://gvisor.dev/docs/"
+        ],
+        "verified_on": "2026-11-30",
+        "host_notes": "The documented installation requires Linux 5.6 or later on x86-64 or ARM64."
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-gvisor"
+    },
+    {
+      "id": "hcs-runhcs",
+      "name": "HCS/runhcs",
+      "category": "Windows isolation",
+      "description": "Windows process containers or Hyper-V utility VM.",
+      "url": "https://github.com/microsoft/hcsshim",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hcs-runhcs"
+    },
+    {
+      "id": "heimdall-sandbox",
+      "name": "Heimdall sandbox",
+      "category": "Process sandbox tools",
+      "description": "Bubblewrap plus Landlock Linux. Seatbelt macOS.",
+      "url": "https://github.com/casualjim/heimdall-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-heimdall-sandbox"
+    },
+    {
+      "id": "hhtpcd-firecracker-sandbox",
+      "name": "hhtpcd firecracker-sandbox",
+      "category": "MicroVM tools",
+      "description": "Firecracker listed in the research sources.",
+      "url": "https://github.com/hhtpcd/firecracker-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hhtpcd-firecracker-sandbox"
+    },
+    {
+      "id": "hopx",
+      "name": "Hopx",
+      "category": "Managed execution services",
+      "description": "Managed sandbox.",
+      "url": "https://hopx.ai/",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hopx"
+    },
+    {
+      "id": "hullwork-sandbox",
+      "name": "Hullwork sandbox",
+      "category": "Execution services and orchestration",
+      "description": "gVisor Kubernetes Pod.",
+      "url": "https://github.com/hullwork/sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hullwork-sandbox"
+    },
+    {
+      "id": "hyper-v",
+      "name": "Hyper-V",
+      "category": "Windows isolation",
+      "description": "Hardware VM.",
+      "url": "https://learn.microsoft.com/windows-server/virtualization/hyper-v/",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hyper-v"
+    },
+    {
+      "id": "hyperlight",
+      "name": "Hyperlight",
+      "category": "Virtualization libraries and building blocks",
+      "description": "KVM/MSHV/WHP microVM library.",
+      "url": "https://github.com/hyperlight-dev/hyperlight",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hyperlight"
+    },
+    {
+      "id": "hyperlight-sandbox",
+      "name": "Hyperlight sandbox",
+      "category": "Language runtimes and WebAssembly",
+      "description": "Hardware microVM embedding WASM/Python/JS.",
+      "url": "https://github.com/hyperlight-dev/hyperlight-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-hyperlight-sandbox"
+    },
+    {
+      "id": "ignite",
+      "name": "ignite",
+      "category": "Historical projects",
+      "description": "Firecracker/KVM via OCI.",
+      "url": "https://github.com/weaveworks/ignite",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-ignite"
+    },
+    {
+      "id": "inclavare-containers",
+      "name": "Inclavare Containers",
+      "category": "Unikernels and confidential computing",
+      "description": "SGX/enclave OCI runtime rune.",
+      "url": "https://github.com/inclavare-containers/inclavare-containers",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-inclavare-containers"
+    },
+    {
+      "id": "incus",
+      "name": "Incus",
+      "category": "Execution services and orchestration",
+      "description": "LXC shared kernel or QEMU VM.",
+      "url": "https://github.com/lxc/incus",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "5 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-incus"
+    },
+    {
+      "id": "ironclaw",
+      "name": "IronClaw",
+      "category": "Execution services and orchestration",
+      "description": "One-shot MCP execution with a gVisor profile in the research.",
+      "url": "https://github.com/IronSecCo/ironclaw",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-ironclaw"
+    },
+    {
+      "id": "island",
+      "name": "island",
+      "category": "Linux isolation primitives",
+      "description": "Landlock.",
+      "url": "https://github.com/landlock-lsm/island",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-island"
+    },
+    {
+      "id": "isobox",
+      "name": "isobox",
+      "category": "Process sandbox tools",
+      "description": "gVisor Linux. AppContainer Windows. Seatbelt macOS.",
+      "url": "https://github.com/can1357/isobox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-isobox"
+    },
+    {
+      "id": "isolate",
+      "name": "Isolate",
+      "category": "Linux isolation primitives",
+      "description": "Linux namespaces/chroot/cgroups.",
+      "url": "https://github.com/ioi/isolate",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-isolate"
+    },
+    {
+      "id": "isolated-vm",
+      "name": "isolated-vm",
+      "category": "Language runtimes and WebAssembly",
+      "description": "V8 isolate integration for Node.js applications.",
+      "url": "https://github.com/laverdet/isolated-vm",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-isolated-vm"
+    },
+    {
+      "id": "judge0-ce",
+      "name": "Judge0 CE",
+      "category": "Process sandbox tools",
+      "description": "Code execution service using Isolate inside Docker.",
+      "url": "https://github.com/judge0/judge0",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Self-hosted"
+        ],
+        "interface": [
+          "HTTP API"
+        ],
+        "host": [
+          "Docker",
+          "Linux"
+        ],
+        "workloads": [
+          "Code submissions"
+        ],
+        "getting_started": "https://github.com/judge0/judge0/blob/master/CHANGELOG.md#deployment-procedure",
+        "sources": [
+          "https://github.com/judge0/judge0/blob/master/CHANGELOG.md#deployment-procedure",
+          "https://ce.judge0.com/"
+        ],
+        "verified_on": "2026-11-30",
+        "host_notes": "The linked deployment uses Docker Compose on Linux. Check the cgroup requirement for the selected release."
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-judge0-ce"
+    },
+    {
+      "id": "k7",
+      "name": "K7",
+      "category": "MicroVM tools",
+      "description": "Virtual machine project whose backend needs further validation.",
+      "url": "https://github.com/katakate/k7",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-k7"
+    },
+    {
+      "id": "kata-containers",
+      "name": "Kata Containers",
+      "category": "Container runtimes",
+      "description": "Container runtime using virtual machines, with QEMU measured in this study.",
+      "url": "https://github.com/kata-containers/kata-containers",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Self-hosted"
+        ],
+        "interface": [
+          "OCI runtime"
+        ],
+        "host": [
+          "Linux",
+          "Hardware virtualization"
+        ],
+        "workloads": [
+          "Container commands"
+        ],
+        "isolation": "Lightweight virtual machines",
+        "getting_started": "https://github.com/kata-containers/kata-containers/blob/main/docs/quick-start-guide.md",
+        "sources": [
+          "https://github.com/kata-containers/kata-containers/blob/main/docs/quick-start-guide.md",
+          "https://github.com/kata-containers/kata-containers/blob/main/docs/installation.md"
+        ],
+        "verified_on": "2026-11-30",
+        "host_notes": "KVM is required for the standard Linux configuration. Check nested virtualization when running inside a VM."
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-kata-containers"
+    },
+    {
+      "id": "kilntainers",
+      "name": "Kilntainers",
+      "category": "Execution services and orchestration",
+      "description": "Provides ephemeral Linux sandboxes to agents through MCP.",
+      "url": "https://github.com/Kiln-AI/Kilntainers",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "5 passing, 2 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-kilntainers"
+    },
+    {
+      "id": "koyeb-sandboxes",
+      "name": "Koyeb Sandboxes",
+      "category": "Managed execution services",
+      "description": "Managed sandbox.",
+      "url": "https://www.koyeb.com/docs/sandboxes",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-koyeb-sandboxes"
+    },
+    {
+      "id": "krun",
+      "name": "krun",
+      "category": "Container runtimes",
+      "description": "OCI runtime integration built on libkrun.",
+      "url": "https://github.com/containers/crun/blob/main/krun.1.md",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-krun"
+    },
+    {
+      "id": "krunvm",
+      "name": "krunvm",
+      "category": "MicroVM tools",
+      "description": "Libkrun/KVM or HVF.",
+      "url": "https://github.com/libkrun/krunvm",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-krunvm"
+    },
+    {
+      "id": "libkrun",
+      "name": "libkrun",
+      "category": "Virtualization libraries and building blocks",
+      "description": "Library for embedding KVM and Hypervisor.framework virtual machines.",
+      "url": "https://github.com/libkrun/libkrun",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-libkrun"
+    },
+    {
+      "id": "libkrunfw",
+      "name": "libkrunfw",
+      "category": "Virtualization libraries and building blocks",
+      "description": "Guest kernel and firmware companion to libkrun. Source availability could not be confirmed on November 30, 2026.",
+      "url": "https://github.com/libkrun/libkrunfw",
+      "availability": "Availability unverified",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-libkrunfw"
+    },
+    {
+      "id": "lima",
+      "name": "Lima",
+      "category": "Virtualization libraries and building blocks",
+      "description": "QEMU/VZ Linux VM.",
+      "url": "https://github.com/lima-vm/lima",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-lima"
+    },
+    {
+      "id": "lxc",
+      "name": "LXC",
+      "category": "Linux isolation primitives",
+      "description": "Linux namespaces/cgroups.",
+      "url": "https://github.com/lxc/lxc",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-lxc"
+    },
+    {
+      "id": "matchlock",
+      "name": "Matchlock",
+      "category": "MicroVM tools",
+      "description": "Firecracker Linux. Apple VZ macOS.",
+      "url": "https://github.com/jingkaihe/matchlock",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-matchlock"
+    },
+    {
+      "id": "mattolson-agent-sandbox",
+      "name": "mattolson agent-sandbox",
+      "category": "Agent development tools",
+      "description": "Docker plus proxy sidecar.",
+      "url": "https://github.com/mattolson/agent-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-mattolson-agent-sandbox"
+    },
+    {
+      "id": "microbox",
+      "name": "Microbox",
+      "category": "Process sandbox tools",
+      "description": "Runs Linux root filesystem images using Linux namespaces and configurable bind mounts.",
+      "url": "https://github.com/hqarroum/microbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-microbox"
+    },
+    {
+      "id": "microsandbox",
+      "name": "microsandbox",
+      "category": "MicroVM tools",
+      "description": "Libkrun KVM.",
+      "url": "https://github.com/superradcompany/microsandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-microsandbox"
+    },
+    {
+      "id": "microsoft-mxc",
+      "name": "Microsoft MXC",
+      "category": "Windows isolation",
+      "description": "Windows AppContainer/process containers. Linux bubblewrap backend.",
+      "url": "https://github.com/microsoft/mxc",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-microsoft-mxc"
+    },
+    {
+      "id": "minijail",
+      "name": "Minijail",
+      "category": "Linux isolation primitives",
+      "description": "Namespaces/seccomp/privilege separation.",
+      "url": "https://github.com/google/minijail",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-minijail"
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal",
+      "category": "Process sandbox tools",
+      "description": "Linux namespaces. macOS libkrun.",
+      "url": "https://github.com/gominimal/minimal",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-minimal"
+    },
+    {
+      "id": "mitos",
+      "name": "Mitos",
+      "category": "Execution services and orchestration",
+      "description": "Firecracker-based runtime studied through a local Go module profile.",
+      "url": "https://github.com/mitos-run/mitos",
+      "availability": "HTTP 404 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-mitos"
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "category": "Managed execution services",
+      "description": "Managed sandbox isolation.",
+      "url": "https://modal.com/docs/guide/sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-modal"
+    },
+    {
+      "id": "monty",
+      "name": "Monty",
+      "category": "Language runtimes and WebAssembly",
+      "description": "Python interpreter for a restricted subset of the language.",
+      "url": "https://github.com/pydantic/monty",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "5 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-monty"
+    },
+    {
+      "id": "nabla-containers",
+      "name": "Nabla Containers",
+      "category": "Historical projects",
+      "description": "Unikernel OCI runtime.",
+      "url": "https://github.com/nabla-containers/runnc",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nabla-containers"
+    },
+    {
+      "id": "nervos",
+      "name": "nervos",
+      "category": "MicroVM tools",
+      "description": "Firecracker listed in the research sources.",
+      "url": "https://github.com/ashishgituser/nervos",
+      "availability": "HTTP 404 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nervos"
+    },
+    {
+      "id": "netclode",
+      "name": "Netclode",
+      "category": "Agent development tools",
+      "description": "Kata Cloud Hypervisor via k3s.",
+      "url": "https://github.com/angristan/netclode",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 3 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-netclode"
+    },
+    {
+      "id": "nixcage",
+      "name": "nixcage",
+      "category": "Agent development tools",
+      "description": "Bubblewrap Linux. Seatbelt macOS.",
+      "url": "https://github.com/hamidr/nixcage",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "5 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nixcage"
+    },
+    {
+      "id": "node-permission-model",
+      "name": "Node permission model",
+      "category": "Language runtimes and WebAssembly",
+      "description": "Node.js runtime permissions for restricting selected capabilities.",
+      "url": "https://github.com/nodejs/node",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-node-permission-model"
+    },
+    {
+      "id": "nono",
+      "name": "nono",
+      "category": "Process sandbox tools",
+      "description": "Applies filesystem access rules to local commands using operating-system sandbox features.",
+      "url": "https://github.com/nolabs-ai/nono",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Local tool"
+        ],
+        "interface": [
+          "CLI"
+        ],
+        "host": [
+          "Linux",
+          "macOS"
+        ],
+        "workloads": [
+          "Local commands"
+        ],
+        "isolation": "Linux Landlock or macOS Seatbelt",
+        "getting_started": "https://nono.sh/docs/quickstart",
+        "sources": [
+          "https://nono.sh/docs/quickstart",
+          "https://www.nono.sh/os-sandbox"
+        ],
+        "verified_on": "2026-11-30",
+        "host_notes": "Platform support depends on Landlock on Linux or Seatbelt on macOS."
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nono"
+    },
+    {
+      "id": "northflank",
+      "name": "Northflank",
+      "category": "Managed execution services",
+      "description": "Managed/BYOC sandbox platform.",
+      "url": "https://northflank.com/product/sandboxes",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-northflank"
+    },
+    {
+      "id": "nsjail",
+      "name": "nsjail",
+      "category": "Linux isolation primitives",
+      "description": "Linux process isolation using namespaces, seccomp and cgroups.",
+      "url": "https://github.com/google/nsjail",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nsjail"
+    },
+    {
+      "id": "nvidia-openshell",
+      "name": "NVIDIA OpenShell",
+      "category": "Execution services and orchestration",
+      "description": "Policy supervisor and sandbox orchestration for Docker and Kubernetes.",
+      "url": "https://github.com/NVIDIA/OpenShell",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-nvidia-openshell"
+    },
+    {
+      "id": "occlum",
+      "name": "Occlum",
+      "category": "Unikernels and confidential computing",
+      "description": "Intel SGX library OS.",
+      "url": "https://github.com/occlum/occlum",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-occlum"
+    },
+    {
+      "id": "onorbumbum-sand",
+      "name": "onorbumbum sand",
+      "category": "macOS and desktop environments",
+      "description": "Apple VZ/Tart Linux or macOS VM.",
+      "url": "https://github.com/onorbumbum/sand",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-onorbumbum-sand"
+    },
+    {
+      "id": "open-interpreter",
+      "name": "Open Interpreter",
+      "category": "Agent development tools",
+      "description": "Code execution through a backend selected by the CLI or host application.",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Local tool"
+        ],
+        "interface": [
+          "CLI"
+        ],
+        "getting_started": "https://github.com/openinterpreter/openinterpreter#installation",
+        "sources": [
+          "https://github.com/openinterpreter/openinterpreter#installation"
+        ],
+        "verified_on": "2026-11-30"
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-open-interpreter"
+    },
+    {
+      "id": "openhands",
+      "name": "OpenHands",
+      "category": "Agent development tools",
+      "description": "Docker/remote runtime sandbox.",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-openhands"
+    },
+    {
+      "id": "openkruise-agents",
+      "name": "OpenKruise Agents",
+      "category": "Execution services and orchestration",
+      "description": "Kubernetes RuntimeClass-dependent.",
+      "url": "https://github.com/openkruise/agents",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-openkruise-agents"
+    },
+    {
+      "id": "opensandbox",
+      "name": "OpenSandbox",
+      "category": "Execution services and orchestration",
+      "description": "Sandbox execution service with a Docker profile in the research.",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Self-hosted"
+        ],
+        "interface": [
+          "HTTP API"
+        ],
+        "host": [
+          "Docker",
+          "Kubernetes"
+        ],
+        "workloads": [
+          "Container commands",
+          "Kubernetes sandboxes"
+        ],
+        "isolation": "Backend depends on the deployment profile",
+        "getting_started": "https://github.com/opensandbox-group/OpenSandbox#getting-started",
+        "sources": [
+          "https://github.com/opensandbox-group/OpenSandbox#getting-started",
+          "https://github.com/opensandbox-group/OpenSandbox/blob/main/docs/architecture/index.md"
+        ],
+        "verified_on": "2026-11-30",
+        "host_notes": "The local profile uses Docker. The cluster deployment uses Kubernetes."
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-opensandbox"
+    },
+    {
+      "id": "packnplay",
+      "name": "packnplay",
+      "category": "Agent development tools",
+      "description": "Docker devcontainer.",
+      "url": "https://github.com/obra/packnplay",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-packnplay"
+    },
+    {
+      "id": "pandastack",
+      "name": "PandaStack",
+      "category": "MicroVM tools",
+      "description": "Provides a self-hosted control plane for disposable Firecracker microVM sandboxes and managed PostgreSQL instances.",
+      "url": "https://github.com/pandastack-io/pandastack-ai",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-pandastack"
+    },
+    {
+      "id": "pent",
+      "name": "Pent",
+      "category": "Process sandbox tools",
+      "description": "Runs an agent and its child processes under an explicit permission policy.",
+      "url": "https://github.com/valentinradu/pent",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-pent"
+    },
+    {
+      "id": "piston",
+      "name": "Piston",
+      "category": "Process sandbox tools",
+      "description": "Code execution service using Isolate inside Docker.",
+      "url": "https://github.com/engineer-man/piston",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Self-hosted"
+        ],
+        "interface": [
+          "HTTP API"
+        ],
+        "host": [
+          "Docker",
+          "Linux"
+        ],
+        "workloads": [
+          "Code submissions"
+        ],
+        "isolation": "Isolate in the documented Docker deployment",
+        "getting_started": "https://github.com/engineer-man/piston#getting-started",
+        "sources": [
+          "https://github.com/engineer-man/piston#getting-started",
+          "https://github.com/engineer-man/piston#security"
+        ],
+        "verified_on": "2026-11-30",
+        "host_notes": "The all-in-one deployment documents Docker, cgroup v2, and Node.js 15 or later."
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-piston"
+    },
+    {
+      "id": "podman",
+      "name": "Podman",
+      "category": "Container runtimes",
+      "description": "Container engine with rootless execution and virtual machines on desktop hosts.",
+      "url": "https://github.com/containers/podman",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-podman"
+    },
+    {
+      "id": "proot",
+      "name": "PRoot",
+      "category": "Linux isolation primitives",
+      "description": "Ptrace path virtualization.",
+      "url": "https://github.com/proot-me/PRoot",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-proot"
+    },
+    {
+      "id": "pyodide",
+      "name": "Pyodide",
+      "category": "Language runtimes and WebAssembly",
+      "description": "Python compiled to WebAssembly for browser and embedded execution.",
+      "url": "https://github.com/pyodide/pyodide",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-pyodide"
+    },
+    {
+      "id": "pysandbox-pypy-sandbox",
+      "name": "PySandbox/PyPy sandbox",
+      "category": "Language runtimes and WebAssembly",
+      "description": "PyPy interpreter sandboxing variants.",
+      "url": "https://github.com/pypy/pypy",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-pysandbox-pypy-sandbox"
+    },
+    {
+      "id": "python-firecracker",
+      "name": "python-firecracker",
+      "category": "Agent development tools",
+      "description": "HTTP service for running Python in a virtual machine.",
+      "url": "https://github.com/okeso/python-firecracker",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "6 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-python-firecracker"
+    },
+    {
+      "id": "qemu",
+      "name": "QEMU",
+      "category": "Virtualization libraries and building blocks",
+      "description": "KVM or TCG full system guest.",
+      "url": "https://github.com/qemu/qemu",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-qemu"
+    },
+    {
+      "id": "quickjs",
+      "name": "QuickJS",
+      "category": "Language runtimes and WebAssembly",
+      "description": "Embeddable JavaScript interpreter with host-defined capabilities.",
+      "url": "https://github.com/bellard/quickjs",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-quickjs"
+    },
+    {
+      "id": "qwenpaw-sandbox",
+      "name": "QwenPaw sandbox",
+      "category": "Agent development tools",
+      "description": "Bwrap/Landlock/AppContainer/restricted tokens.",
+      "url": "https://github.com/agentscope-ai/QwenPaw",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 2 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-qwenpaw-sandbox"
+    },
+    {
+      "id": "rankgnar-agent-sandbox",
+      "name": "rankgnar agent-sandbox",
+      "category": "Agent development tools",
+      "description": "Bubblewrap namespaces.",
+      "url": "https://github.com/rankgnar/agent-sandbox",
+      "availability": "HTTP 404 on 2026-11-30",
+      "coverage": "0 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-rankgnar-agent-sandbox"
+    },
+    {
+      "id": "runbox",
+      "name": "runbox",
+      "category": "Linux isolation primitives",
+      "description": "Runs processes with separate user, process, and mount namespaces.",
+      "url": "https://github.com/sahilb315/runbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-runbox"
+    },
+    {
+      "id": "runc",
+      "name": "runc",
+      "category": "Container runtimes",
+      "description": "OCI runtime built on Linux namespaces and resource controls.",
+      "url": "https://github.com/opencontainers/runc",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-runc"
+    },
+    {
+      "id": "runloop",
+      "name": "Runloop",
+      "category": "Managed execution services",
+      "description": "Managed devboxes.",
+      "url": "https://www.runloop.ai/",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-runloop"
+    },
+    {
+      "id": "runv",
+      "name": "runV",
+      "category": "Historical projects",
+      "description": "Historical hypervisor OCI runtime.",
+      "url": "https://github.com/hyperhq/runv",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 4 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-runv"
+    },
+    {
+      "id": "sacre-bleu",
+      "name": "sacre bleu",
+      "category": "Linux isolation primitives",
+      "description": "Seccomp/Landlock.",
+      "url": "https://github.com/hsaliak/sacre_bleu",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sacre-bleu"
+    },
+    {
+      "id": "sandbox0",
+      "name": "Sandbox0",
+      "category": "Execution services and orchestration",
+      "description": "Sandbox orchestration with a recorded Nomad and gVisor architecture.",
+      "url": "https://github.com/sandbox0-ai/sandbox0",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "5 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandbox0"
+    },
+    {
+      "id": "sandbox2",
+      "name": "Sandbox2",
+      "category": "Linux isolation primitives",
+      "description": "Seccomp namespaces broker.",
+      "url": "https://github.com/google/sandboxed-api",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandbox2"
+    },
+    {
+      "id": "sandboxie-plus",
+      "name": "Sandboxie Plus",
+      "category": "Windows isolation",
+      "description": "Windows kernel-driver interception and token restrictions.",
+      "url": "https://github.com/sandboxie-plus/Sandboxie",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandboxie-plus"
+    },
+    {
+      "id": "sandlock-bkmashiro",
+      "name": "Sandlock bkmashiro",
+      "category": "Process sandbox tools",
+      "description": "Landlock/seccomp/user notification shared kernel.",
+      "url": "https://github.com/bkmashiro/Sandlock",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandlock-bkmashiro"
+    },
+    {
+      "id": "sandlock-multikernel",
+      "name": "Sandlock multikernel",
+      "category": "Process sandbox tools",
+      "description": "Landlock/seccomp/user notification shared kernel.",
+      "url": "https://github.com/multikernel/sandlock",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandlock-multikernel"
+    },
+    {
+      "id": "sandy",
+      "name": "Sandy",
+      "category": "Managed execution services",
+      "description": "Firecracker/KVM.",
+      "url": "https://github.com/Weftsh/sandy",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sandy"
+    },
+    {
+      "id": "sbox",
+      "name": "sbox",
+      "category": "macOS and desktop environments",
+      "description": "MacOS Seatbelt.",
+      "url": "https://github.com/qweeze/sbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sbox"
+    },
+    {
+      "id": "sculptor",
+      "name": "Sculptor",
+      "category": "Agent development tools",
+      "description": "Containers.",
+      "url": "https://github.com/imbue-ai/sculptor",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sculptor"
+    },
+    {
+      "id": "shai",
+      "name": "shai",
+      "category": "Agent development tools",
+      "description": "Runs coding agents in a container with configurable workspace access.",
+      "url": "https://github.com/colony-2/shai",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-shai"
+    },
+    {
+      "id": "shuru",
+      "name": "Shuru",
+      "category": "macOS and desktop environments",
+      "description": "Apple VZ. experimental Linux ARM64 KVM.",
+      "url": "https://github.com/superhq-ai/shuru",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "6 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-shuru"
+    },
+    {
+      "id": "sig-agent-sandbox",
+      "name": "SIG agent-sandbox",
+      "category": "Execution services and orchestration",
+      "description": "Kubernetes sandbox resources with runc and gVisor profiles in the research.",
+      "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Self-hosted"
+        ],
+        "interface": [
+          "Kubernetes API"
+        ],
+        "host": [
+          "Kubernetes"
+        ],
+        "workloads": [
+          "Kubernetes sandboxes"
+        ],
+        "getting_started": "https://agent-sandbox.sigs.k8s.io/docs/getting_started/",
+        "sources": [
+          "https://agent-sandbox.sigs.k8s.io/docs/getting_started/",
+          "https://agent-sandbox.sigs.k8s.io/docs/getting_started/install_prerequisites/"
+        ],
+        "verified_on": "2026-11-30",
+        "host_notes": "The getting-started guide requires a Kubernetes cluster and kubectl."
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sig-agent-sandbox"
+    },
+    {
+      "id": "slok-sbx",
+      "name": "slok sbx",
+      "category": "MicroVM tools",
+      "description": "Firecracker/KVM.",
+      "url": "https://github.com/slok/sbx",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-slok-sbx"
+    },
+    {
+      "id": "smolvm-smol-machines",
+      "name": "smolvm smol-machines",
+      "category": "MicroVM tools",
+      "description": "Libkrun KVM.",
+      "url": "https://github.com/smol-machines/smolvm",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-smolvm-smol-machines"
+    },
+    {
+      "id": "strangeclaw",
+      "name": "strangeClaw",
+      "category": "Agent development tools",
+      "description": "Agent execution with a Firecracker mode.",
+      "url": "https://github.com/itsthestranger/strangeClaw",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-strangeclaw"
+    },
+    {
+      "id": "swe-agent",
+      "name": "SWE-agent",
+      "category": "Agent development tools",
+      "description": "Docker via environment harness.",
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-swe-agent"
+    },
+    {
+      "id": "swe-rex",
+      "name": "SWE-ReX",
+      "category": "Process sandbox tools",
+      "description": "Local/Docker/remote deployment.",
+      "url": "https://github.com/SWE-agent/SWE-ReX",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-swe-rex"
+    },
+    {
+      "id": "syd",
+      "name": "Syd",
+      "category": "Linux isolation primitives",
+      "description": "Seccomp user-notify and Landlock.",
+      "url": "https://git.sr.ht/~alip/syd",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-syd"
+    },
+    {
+      "id": "sysbox",
+      "name": "Sysbox",
+      "category": "Container runtimes",
+      "description": "Runc-derived user namespace system containers.",
+      "url": "https://github.com/nestybox/sysbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-sysbox"
+    },
+    {
+      "id": "systemd-run-nspawn",
+      "name": "systemd-run/nspawn",
+      "category": "Linux isolation primitives",
+      "description": "Systemd namespaces/seccomp/cgroups/container.",
+      "url": "https://github.com/systemd/systemd",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 1 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-systemd-run-nspawn"
+    },
+    {
+      "id": "tart",
+      "name": "Tart",
+      "category": "macOS and desktop environments",
+      "description": "Apple VZ macOS/Linux VM.",
+      "url": "https://github.com/openai/tart",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-tart"
+    },
+    {
+      "id": "thomaspeklak-agent-sandbox",
+      "name": "thomaspeklak agent-sandbox",
+      "category": "Agent development tools",
+      "description": "Rootless Podman.",
+      "url": "https://github.com/thomaspeklak/agent-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "1 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-thomaspeklak-agent-sandbox"
+    },
+    {
+      "id": "torkbot-sandbox",
+      "name": "torkbot sandbox",
+      "category": "MicroVM tools",
+      "description": "Libkrun/KVM or HVF.",
+      "url": "https://github.com/torkbot/sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-torkbot-sandbox"
+    },
+    {
+      "id": "tupper",
+      "name": "Tupper",
+      "category": "macOS and desktop environments",
+      "description": "Apple Containers. experimental Firecracker.",
+      "url": "https://github.com/lightbearco/tupper",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-tupper"
+    },
+    {
+      "id": "unikraft-kraftkit",
+      "name": "Unikraft KraftKit",
+      "category": "Unikernels and confidential computing",
+      "description": "QEMU/Firecracker unikernel.",
+      "url": "https://github.com/unikraft/kraftkit",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "6 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-unikraft-kraftkit"
+    },
+    {
+      "id": "urunc",
+      "name": "urunc",
+      "category": "Unikernels and confidential computing",
+      "description": "OCI-to-unikernel VMM backends.",
+      "url": "https://github.com/urunc-dev/urunc",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "4 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-urunc"
+    },
+    {
+      "id": "utm",
+      "name": "UTM",
+      "category": "macOS and desktop environments",
+      "description": "QEMU or Apple VZ.",
+      "url": "https://github.com/utmapp/UTM",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-utm"
+    },
+    {
+      "id": "vercel-sandbox",
+      "name": "Vercel Sandbox",
+      "category": "Managed execution services",
+      "description": "Managed Firecracker.",
+      "url": "https://vercel.com/docs/vercel-sandbox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-vercel-sandbox"
+    },
+    {
+      "id": "vibebin",
+      "name": "vibebin",
+      "category": "Execution services and orchestration",
+      "description": "Incus/LXC.",
+      "url": "https://github.com/jgbrwn/vibebin",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "7 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-vibebin"
+    },
+    {
+      "id": "vm2",
+      "name": "vm2",
+      "category": "Language runtimes and WebAssembly",
+      "description": "JavaScript sandbox built around Node.js contexts.",
+      "url": "https://github.com/patriksimek/vm2",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "2 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-vm2"
+    },
+    {
+      "id": "wasmedge",
+      "name": "WasmEdge",
+      "category": "Language runtimes and WebAssembly",
+      "description": "WebAssembly runtime supporting WASI workloads.",
+      "url": "https://github.com/WasmEdge/WasmEdge",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "7 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-wasmedge"
+    },
+    {
+      "id": "wasmer",
+      "name": "Wasmer",
+      "category": "Language runtimes and WebAssembly",
+      "description": "WebAssembly runtime supporting WASI and WASIX.",
+      "url": "https://github.com/wasmerio/wasmer",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "8 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-wasmer"
+    },
+    {
+      "id": "wasmtime",
+      "name": "Wasmtime",
+      "category": "Language runtimes and WebAssembly",
+      "description": "WebAssembly runtime with WASI capability-based access.",
+      "url": "https://github.com/bytecodealliance/wasmtime",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "7 passing, 0 failing records",
+      "metadata": {
+        "deployment": [
+          "Embedded",
+          "Local tool"
+        ],
+        "interface": [
+          "CLI",
+          "Library"
+        ],
+        "workloads": [
+          "Wasm extensions"
+        ],
+        "isolation": "WebAssembly sandbox with host-supplied capabilities",
+        "getting_started": "https://docs.wasmtime.dev/cli-install.html",
+        "sources": [
+          "https://docs.wasmtime.dev/cli-install.html",
+          "https://docs.wasmtime.dev/"
+        ],
+        "verified_on": "2026-11-30"
+      },
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-wasmtime"
+    },
+    {
+      "id": "windows-sandbox",
+      "name": "Windows Sandbox",
+      "category": "Windows isolation",
+      "description": "Hyper-V disposable Windows VM.",
+      "url": "https://learn.microsoft.com/windows/security/application-security/application-isolation/windows-sandbox/",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-windows-sandbox"
+    },
+    {
+      "id": "workdir",
+      "name": "Workdir",
+      "category": "MicroVM tools",
+      "description": "Firecracker execution with a jailer and a separate mock mode.",
+      "url": "https://github.com/mv37-org/workdir",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-workdir"
+    },
+    {
+      "id": "workerd",
+      "name": "workerd",
+      "category": "Language runtimes and WebAssembly",
+      "description": "Cloudflare Workers runtime built around V8 isolates.",
+      "url": "https://github.com/cloudflare/workerd",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-workerd"
+    },
+    {
+      "id": "yolobox",
+      "name": "yolobox",
+      "category": "Agent development tools",
+      "description": "Docker container.",
+      "url": "https://github.com/finbarr/yolobox",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "3 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-yolobox"
+    },
+    {
+      "id": "youki",
+      "name": "youki",
+      "category": "Container runtimes",
+      "description": "Linux namespaces/seccomp/cgroups.",
+      "url": "https://github.com/youki-dev/youki",
+      "availability": "HTTP 200 on 2026-11-30",
+      "coverage": "0 passing, 0 failing records",
+      "metadata": {},
+      "catalog_url": "https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md#resource-youki"
+    }
+  ]
+}
