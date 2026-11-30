@@ -16,17 +16,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
-      contents: write
-      pull-requests: write
+      contents: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: main
+          persist-credentials: false
       - name: Propose updated overview files
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.SANDBOX_SYNC_TOKEN }}
         run: |
           set -euo pipefail
+          : "${GH_TOKEN:?Configure the SANDBOX_SYNC_TOKEN repository secret}"
+          gh auth setup-git --hostname github.com
           branch=automation/sandbox-overview
           overview=docs/awesome-agent-sandboxes
           source="$RUNNER_TEMP/sandbox-source"
@@ -46,10 +48,10 @@ jobs:
           existing=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --base main --json number,author,headRefName | jq --arg prefix "$branch-" '[.[] | select(.headRefName | startswith($prefix))]')
           if [[ $(jq length <<< "$existing") != 0 ]]; then
             test "$(jq length <<< "$existing")" = 1
-            test "$(jq -r '.[0].author.login' <<< "$existing")" = 'app/github-actions'
+            test "$(jq -r '.[0].author.login' <<< "$existing")" = "$(gh api user --jq .login)"
             branch=$(jq -r '.[0].headRefName' <<< "$existing")
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git config user.name 'tokenonaut-sync'
+            git config user.email 'tokenonaut@gmail.com'
             git fetch --no-tags origin "$branch"
             git switch -c "$branch" FETCH_HEAD
             git merge --no-edit main
@@ -64,7 +66,7 @@ jobs:
             git add -- "$overview/$file"
           done
           if ! git diff --cached --quiet; then
-            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Sync sandbox overview" -m "Source: tokenonaut/awesome-agent-sandboxes@$revision"
+            git -c user.name='tokenonaut-sync' -c user.email='tokenonaut@gmail.com' commit -m "Sync sandbox overview" -m "Source: tokenonaut/awesome-agent-sandboxes@$revision"
           fi
           git push origin "HEAD:refs/heads/$branch"
           if [[ $(jq length <<< "$existing") = 0 ]]; then
