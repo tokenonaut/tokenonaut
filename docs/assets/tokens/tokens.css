@@ -1,0 +1,33 @@
+@font-face{font-family:Inter;src:url('../fonts/Inter-Variable.ttf') format('truetype');font-weight:100 900;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url('../fonts/IBMPlexMono-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url('../fonts/IBMPlexMono-Medium.ttf') format('truetype');font-weight:500;font-display:swap}
+:root{--tn-font-sans:Inter,Arial,sans-serif;--tn-font-mono:'IBM Plex Mono',Consolas,monospace;--tn-radius-control:4px;--tn-radius-card:12px;--tn-radius-pill:999px;--tn-content-max:1200px;--tn-reading-max:68ch;--tn-motion-fast:120ms;--tn-motion-normal:180ms;}
+:root{--tn-radius-control:4px;--tn-radius-card:12px;--tn-radius-pill:999px;--tn-content-max:1200px;--tn-reading-max:68ch;--tn-motion-fast:120ms;--tn-motion-normal:180ms;}
+:root{--tn-palette-ink:#090E12;}
+:root{--tn-palette-paper:#EFF3EE;}
+:root{--tn-palette-muted:#B5C3C1;}
+:root{--tn-palette-mint:#80FAC2;}
+:root{--tn-palette-line:#364240;}
+:root{--tn-palette-cyan:#55DDF2;}
+:root{--tn-palette-amber:#F7C66B;}
+:root{--tn-palette-coral:#FF928F;}
+:root{--tn-palette-violet:#C1AEFF;}
+:root{--tn-type-display:72px;}
+:root{--tn-type-h1:56px;}
+:root{--tn-type-h2:40px;}
+:root{--tn-type-h3:28px;}
+:root{--tn-type-body:18px;}
+:root{--tn-type-small:14px;}
+:root{--tn-type-label:12px;}
+:root{--tn-space-0:0px;}
+:root{--tn-space-4:4px;}
+:root{--tn-space-8:8px;}
+:root{--tn-space-12:12px;}
+:root{--tn-space-16:16px;}
+:root{--tn-space-24:24px;}
+:root{--tn-space-32:32px;}
+:root{--tn-space-48:48px;}
+:root{--tn-space-64:64px;}
+:root{--tn-space-96:96px;}
+:root,[data-theme="dark"]{color-scheme:dark;--tn-color-bg:#090E12;--tn-color-surface:#111C20;--tn-color-raised:#1A292C;--tn-color-text:#EFF3EE;--tn-color-muted:#B5C3C1;--tn-color-accent:#80FAC2;--tn-color-accentHover:#B1FFDA;--tn-color-onAccent:#090E12;--tn-color-info:#55DDF2;--tn-color-warning:#F7C66B;--tn-color-error:#FF928F;--tn-color-border:#364240;--tn-color-controlBorder:#71867F;--tn-color-focus:#80FAC2;}
+[data-theme="light"]{color-scheme:light;--tn-color-bg:#F4F7F3;--tn-color-surface:#FFFFFF;--tn-color-raised:#E7EEE8;--tn-color-text:#10231E;--tn-color-muted:#4B6259;--tn-color-accent:#006B4B;--tn-color-accentHover:#004F38;--tn-color-onAccent:#FFFFFF;--tn-color-info:#006B80;--tn-color-warning:#805300;--tn-color-error:#AD3035;--tn-color-border:#CBD6D0;--tn-color-controlBorder:#5D7569;--tn-color-focus:#006B4B;}

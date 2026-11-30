@@ -11,7 +11,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap bar"><a class="wordmark" href="index.html">Tokenonaut<span aria-hidden="true">_</span></a>
-    <nav aria-label="Main"><a href="research.html" aria-current="page">Research</a><a href="https://github.com/tokenonaut">GitHub ↗</a></nav>
+    <nav aria-label="Main"><a href="index.html#projects">Projects</a><a href="research.html" aria-current="page">Research</a><a href="https://github.com/tokenonaut">GitHub ↗</a></nav>
   </header>
   <main class="wrap study" id="main">
     <p class="eyebrow">Tokenonaut Lab / Proposed study</p>
@@ -19,7 +19,7 @@
     <p class="intro">Can one GPU serve more tokens per second while keeping the wait for the first token short enough for an interactive user?</p>
     <section class="band"><h2>The comparison</h2><div><p>Start with one active request. Then serve overlapping requests using the same prompts, input lengths and output limit. Keep the GPU, model revision, serving engine and cache settings fixed across runs.</p>
       <p>The hardware and serving stack are still open. This is the study design. Measurements will follow once the setup is fixed.</p></div></section>
-    <section class="band"><h2>What we’ll measure</h2><dl>
+    <section class="band"><h2>Planned measurements</h2><dl>
       <dt>Time to first token</dt><dd>Milliseconds from sending the request to receiving its first generated token. Report the median and p95 across completed requests.</dd>
       <dt>Output throughput</dt><dd>Total generated tokens across completed requests divided by elapsed wall-clock seconds for the run. Record errors and timeouts alongside the rate.</dd>
     </dl></section>

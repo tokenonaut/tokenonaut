@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Tokenonaut | Independent AI infrastructure research</title>
-  <meta name="description" content="An independent engineering lab investigating how language models behave under load. Explore the first Tokenonaut study and suggest a workload.">
+  <meta name="description" content="Explore AI infrastructure with Tokenonaut. Choose an agent execution environment and inspect a proposed study of GPU concurrency.">
   <link rel="icon" href="assets/tokenonaut.jpeg">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -12,20 +12,33 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap bar">
     <a class="wordmark" href="index.html" aria-current="page">Tokenonaut<span aria-hidden="true">_</span></a>
-    <nav aria-label="Main"><a href="research.html">Research</a><a href="https://github.com/tokenonaut">GitHub ↗</a></nav>
+    <nav aria-label="Main"><a href="#projects">Projects</a><a href="research.html">Research</a><a href="https://github.com/tokenonaut">GitHub ↗</a></nav>
   </header>
   <main id="main">
     <section class="wrap hero">
       <div>
-        <p class="eyebrow">Independent engineering lab</p>
         <h1>Exploring the limits of <em>AI infrastructure.</em></h1>
-        <p class="intro">For engineers running language models on GPUs. We study what happens to latency, throughput and memory as serving conditions change.</p>
-        <a class="button" href="research.html">Explore the first study <span aria-hidden="true">→</span></a>
+        <p class="intro">I'm Tokenonaut, a traveler through AI infrastructure. My route runs through GPUs, inference engines, Kubernetes and agents. At each stop, I ask what the technology does, where it breaks, and when it is useful.</p>
+        <a class="button" href="#projects">Explore agent sandboxes <span aria-hidden="true">↓</span></a>
       </div>
       <div class="portrait"><img src="assets/tokenonaut.jpeg" width="1254" height="1254" alt="Tokenonaut astronaut with a green terminal prompt reflected in the visor"></div>
     </section>
+    <section id="projects" class="wrap band">
+      <div><p class="eyebrow">Current project</p><h2><a href="https://github.com/tokenonaut/awesome-agent-sandboxes">awesome-agent-sandboxes</a></h2></div>
+      <div>
+        <p>Where should an agent run your code? Start with the isolation and recovery behavior your workload needs, then use the catalog to shortlist execution environments.</p>
+        <a class="textlink" href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/docs/choosing.md">Choose by workload →</a>
+        <p class="evidence">The research articles recalculate statistics from archived data. Some original logs and versions are missing. Catalog inclusion carries no security assurance.</p>
+        <nav class="documents" aria-label="Sandbox project documents">
+          <a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md">Catalog</a>
+          <a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/ARTICLES.md">Articles</a>
+          <a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/METHODOLOGY.md">Methodology</a>
+          <a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/EVIDENCE.md">Evidence limits</a>
+        </nav>
+      </div>
+    </section>
     <section class="wrap band">
-      <div><p class="eyebrow">Current research</p><h2>One GPU. <br>Concurrent requests.</h2></div>
+      <div><p class="eyebrow">Planned investigation</p><h2>One GPU. <br>Concurrent requests.</h2></div>
       <div><p>Two people send a prompt at the same time. How long does each wait for the first token, and how many tokens can the server deliver between them?</p>
         <a class="textlink" href="research.html">Read the proposed comparison →</a></div>
     </section>
