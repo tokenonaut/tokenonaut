@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A directory of agent sandboxes and five engineering studies of archived runtime measurements.">
+  <title>Agent sandboxes · Tokenonaut Research</title>
+  <link rel="stylesheet" href="./overview.css">
+</head>
+<body>
+  <header><span>Tokenonaut <b>/</b> Research</span><a href="https://github.com/tokenonaut/awesome-agent-sandboxes">GitHub repository ↗</a></header>
+  <main>
+    <section class="intro">
+      <p class="meta">Research edition · 30 November 2026</p>
+      <h1>Agent sandboxes</h1>
+      <p class="lead">Choose an execution environment by the operation your agent needs to finish. Explore 185 candidates and five studies of archived runs.</p>
+      <nav aria-label="Explore the research"><a class="button" href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md">Browse the catalog →</a><a href="#studies">Read the studies ↓</a></nav>
+    </section>
+    <section class="feature" aria-labelledby="startup">
+      <div><p class="meta">Historical measurements</p><h2 id="startup">When does startup end?</h2>
+      <p>Across 50 fresh instances per runtime, p95 time to a completed echo was 276 ms for gVisor and 6,984 ms for Kata. Both profiles used local images on one WSL2 host.</p>
+      <p>The original logs and runtime versions are missing. These timings describe the archived profiles.</p><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/data/startup.csv">Inspect the trial data →</a></div>
+      <a href="./startup.png" aria-label="Open the full-size startup latency chart"><img src="./startup.png" width="1920" height="1152" alt="Cumulative p95 increases from container creation to echo and Python completion for both runtimes."></a>
+    </section>
+    <section id="studies"><h2>Five engineering studies</h2><ul>
+      <li><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/articles/01-inventory.md"><strong>Inventory coverage</strong><span>Which candidates have a recorded run?</span><b aria-hidden="true">↗</b></a></li>
+      <li><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/articles/02-startup.md"><strong>Startup latency</strong><span>When does the first useful command finish?</span><b aria-hidden="true">↗</b></a></li>
+      <li><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/articles/03-fanout.md"><strong>Fan-out</strong><span>How long until every tool result arrives?</span><b aria-hidden="true">↗</b></a></li>
+      <li><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/articles/04-rollback.md"><strong>Rollback</strong><span>Which files return to their previous state?</span><b aria-hidden="true">↗</b></a></li>
+      <li><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/articles/05-readiness.md"><strong>CLI readiness</strong><span>What happens between the first marker and process exit?</span><b aria-hidden="true">↗</b></a></li>
+    </ul></section>
+    <section class="notes"><h2>Working with the evidence</h2><p>The inventory records at least one runtime result for 142 of 185 candidates. Its gVisor row has zero records, while the separate startup dataset contains 50. The archive leaves that difference unresolved.</p><nav aria-label="Evidence and methods"><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/EVIDENCE.md">Evidence register</a><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/METHODOLOGY.md">Methodology</a><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/benchmarks/startup/README.md">Startup protocol</a></nav></section>
+  </main>
+  <footer>Tokenonaut Research <a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/LICENSE.md">License</a></footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+name: Check sandbox overview
+on:
+  pull_request:
+    paths:
+      - 'docs/awesome-agent-sandboxes/**'
+      - '.github/workflows/sandbox-overview.yml'
+permissions:
+  contents: read
+jobs:
+  overview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Validate published files and local references
+        working-directory: docs/awesome-agent-sandboxes
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlsplit
+
+          class Overview(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if "id" in attrs:
+                      ids.add(attrs["id"])
+                  for key in ("href", "src"):
+                      if key in attrs:
+                          urls.append(urlsplit(attrs[key]))
+
+          ids, urls = set(), []
+          Overview().feed(Path("index.html").read_text(encoding="utf-8"))
+          assert Path("overview.css").stat().st_size
+          assert Path("startup.png").read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
+          for url in urls:
+              if not url.scheme and not url.netloc:
+                  if url.path:
+                      assert Path(url.path).is_file(), url
+                  elif url.fragment:
+                      assert url.fragment in ids, url
+          PY
