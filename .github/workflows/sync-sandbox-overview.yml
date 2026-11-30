@@ -34,13 +34,23 @@ jobs:
           source="$RUNNER_TEMP/sandbox-source"
           git clone --quiet --depth 1 --branch main https://github.com/tokenonaut/awesome-agent-sandboxes.git "$source"
           revision=$(git -C "$source" rev-parse HEAD)
-          git -C "$source" show HEAD:pages/index.html > "$RUNNER_TEMP/index.html"
-          git -C "$source" show HEAD:pages/overview.css > "$RUNNER_TEMP/overview.css"
-          git -C "$source" show HEAD:assets/startup.png > "$RUNNER_TEMP/startup.png"
-          files=(index.html overview.css startup.png)
-          if cmp -s "$RUNNER_TEMP/index.html" "$overview/index.html" &&
-             cmp -s "$RUNNER_TEMP/overview.css" "$overview/overview.css" &&
-             cmp -s "$RUNNER_TEMP/startup.png" "$overview/startup.png"; then
+          paths=(pages/index.html pages/overview.css assets/startup.png)
+          if git -C "$source" cat-file -e HEAD:pages/catalog.js 2>/dev/null; then
+            paths+=(pages/catalog.js pages/catalog.json pages/astronaut.webp
+                    pages/Inter-Variable.ttf pages/IBMPlexMono-Regular.ttf
+                    pages/Inter-OFL.txt pages/IBMPlexMono-OFL.txt)
+          fi
+          files=()
+          changed=false
+          for path in "${paths[@]}"; do
+            file="${path##*/}"
+            git -C "$source" show "HEAD:$path" > "$RUNNER_TEMP/$file"
+            files+=("$file")
+            if ! cmp -s "$RUNNER_TEMP/$file" "$overview/$file"; then
+              changed=true
+            fi
+          done
+          if [[ "$changed" = false ]]; then
             echo "Overview is current at source revision $revision."
             exit 0
           fi
@@ -72,5 +82,5 @@ jobs:
           if [[ $(jq length <<< "$existing") = 0 ]]; then
             gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
               --title "Sync the agent sandbox overview" \
-              --body "Update the published HTML, stylesheet, and startup chart from tokenonaut/awesome-agent-sandboxes@${revision}. Review and merge to publish."
+              --body "Update the published field guide from tokenonaut/awesome-agent-sandboxes@${revision}. Review and merge to publish."
           fi
