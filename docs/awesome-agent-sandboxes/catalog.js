@@ -49,6 +49,24 @@ function matches(resource, filters, fields) {
   });
 }
 
+function atlasDetails(result) {
+  const panel = document.createElement("details");
+  panel.append(element("summary", "Atlas test results"), element("p", result.checked));
+  if (result.issue) panel.append(element("p", "Failure or limitation: " + result.issue));
+  if (result.checks.length) panel.append(element("p", result.checks.join(" · ")));
+  if (result.measurements.length) {
+    const series = document.createElement("details");
+    series.append(element("summary", "Measurement records (" + result.measurements.length + ")"));
+    const list = document.createElement("ul");
+    for (const line of result.measurements) list.append(element("li", line));
+    series.append(list);
+    panel.append(series);
+  } else {
+    panel.append(element("p", "No additional structured timing series in this atlas extract."));
+  }
+  return panel;
+}
+
 function resourceCard(resource, labels, outcomes) {
   const entry = document.createElement("li");
   entry.id = "resource-" + resource.id;
@@ -56,6 +74,7 @@ function resourceCard(resource, labels, outcomes) {
   heading.append(link(resource.name, resource.url));
   entry.append(element("p", resource.category), heading, element("p", resource.description));
   if (resource.atlas_status) entry.append(element("p", "Atlas outcome: " + outcomes[resource.atlas_status]));
+  if (resource.atlas_result) entry.append(atlasDetails(resource.atlas_result));
   const setup = resource.metadata.getting_started;
   if (setup) entry.append(link("Official setup", setup));
   else entry.append(element("p", "Official setup: Unknown"));
