@@ -1,0 +1,76 @@
+name: Sync sandbox overview
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sandbox-overview-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Propose updated overview files
+        env:
+          GH_TOKEN: ${{ secrets.SANDBOX_SYNC_TOKEN }}
+        run: |
+          set -euo pipefail
+          : "${GH_TOKEN:?Configure the SANDBOX_SYNC_TOKEN repository secret}"
+          gh auth setup-git --hostname github.com
+          branch=automation/sandbox-overview
+          overview=docs/awesome-agent-sandboxes
+          source="$RUNNER_TEMP/sandbox-source"
+          git clone --quiet --depth 1 --branch main https://github.com/tokenonaut/awesome-agent-sandboxes.git "$source"
+          revision=$(git -C "$source" rev-parse HEAD)
+          git -C "$source" show HEAD:pages/index.html > "$RUNNER_TEMP/index.html"
+          git -C "$source" show HEAD:pages/overview.css > "$RUNNER_TEMP/overview.css"
+          git -C "$source" show HEAD:assets/startup.png > "$RUNNER_TEMP/startup.png"
+          files=(index.html overview.css startup.png)
+          if cmp -s "$RUNNER_TEMP/index.html" "$overview/index.html" &&
+             cmp -s "$RUNNER_TEMP/overview.css" "$overview/overview.css" &&
+             cmp -s "$RUNNER_TEMP/startup.png" "$overview/startup.png"; then
+            echo "Overview is current at source revision $revision."
+            exit 0
+          fi
+
+          existing=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --base main --json number,author,headRefName | jq --arg prefix "$branch-" '[.[] | select(.headRefName | startswith($prefix))]')
+          if [[ $(jq length <<< "$existing") != 0 ]]; then
+            test "$(jq length <<< "$existing")" = 1
+            test "$(jq -r '.[0].author.login' <<< "$existing")" = "$(gh api user --jq .login)"
+            branch=$(jq -r '.[0].headRefName' <<< "$existing")
+            git config user.name 'tokenonaut-sync'
+            git config user.email 'tokenonaut@gmail.com'
+            git fetch --no-tags origin "$branch"
+            git switch -c "$branch" FETCH_HEAD
+            git merge --no-edit main
+          else
+            branch="$branch-$revision"
+            git switch -c "$branch" main
+          fi
+
+          for file in "${files[@]}"; do
+            test ! -L "$overview/$file"
+            install -m 644 "$RUNNER_TEMP/$file" "$overview/$file"
+            git add -- "$overview/$file"
+          done
+          if ! git diff --cached --quiet; then
+            git -c user.name='tokenonaut-sync' -c user.email='tokenonaut@gmail.com' commit -m "Sync sandbox overview" -m "Source: tokenonaut/awesome-agent-sandboxes@$revision"
+          fi
+          git push origin "HEAD:refs/heads/$branch"
+          if [[ $(jq length <<< "$existing") = 0 ]]; then
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
+              --title "Sync the agent sandbox overview" \
+              --body "Update the published HTML, stylesheet, and startup chart from tokenonaut/awesome-agent-sandboxes@${revision}. Review and merge to publish."
+          fi
