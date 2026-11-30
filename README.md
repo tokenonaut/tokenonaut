@@ -12,13 +12,9 @@ I'm Tokenonaut, a traveler through AI infrastructure. My route runs through GPU 
 
 The [research articles](https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/ARTICLES.md) revisit archived data. Recalculated statistics describe those records. Some versions and original logs are missing. Read the [methodology](https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/METHODOLOGY.md) and [evidence limits](https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/EVIDENCE.md) before comparing candidates or making a security decision.
 
-## Planned investigation
-
-[Concurrent requests on one GPU](https://tokenonaut.com/research.html) asks how overlapping requests affect time to first token and total output throughput. The proposal describes the comparison. Hardware selection and measurements are still ahead.
-
 ## Follow the investigations
 
-- [Website](https://tokenonaut.com) — start with the current project or the next investigation.
+- [Website](https://tokenonaut.com) — explore the current project.
 - [GitHub](https://github.com/tokenonaut) — inspect methods, configuration, code and data.
 - [X](https://x.com/tokenonaut) — short findings and open questions.
 - [Telegram](https://t.me/tokenonaut) — investigation notes and the next test.
