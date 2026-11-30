@@ -18,36 +18,67 @@
   <title>Awesome Agent Sandboxes · Tokenonaut Research</title>
 </head>
 <body>
-  <header><a href="https://tokenonaut.com">Tokenonaut</a><span>Research</span><a href="https://github.com/tokenonaut/awesome-agent-sandboxes">GitHub repository ↗</a></header>
+  <a class="skip" href="#catalog">Skip to catalog</a>
+  <header><a class="wordmark" href="https://tokenonaut.com">Tokenonaut</a><span class="header-channel">Research</span><a href="https://github.com/tokenonaut/awesome-agent-sandboxes">GitHub repository ↗</a></header>
   <main>
     <section class="intro">
       <div>
-        <p class="meta">Exploring the limits of AI infrastructure.</p>
+        <p class="meta">Tokenonaut field guide</p>
         <h1>Awesome Agent Sandboxes</h1>
-        <p class="lead">A Tokenonaut field guide to agent execution environments.</p>
-        <p>I follow the work an agent needs to finish, from running a command to recovering a workspace. Start with your workload, compare requirements, then open the project’s setup guide.</p>
+        <p class="lead">Choose where your agent runs code.</p>
+        <p>Explore 185 execution environments, compare their requirements and inspect the results of workstation tests.</p>
         <nav aria-label="Explore the field guide">
-          <a class="button" href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/docs/choosing.md">Choose a Sandbox</a>
-          <a href="#catalog">Browse the Catalog</a><a href="#studies">Read the Research</a>
+          <a class="button" href="#catalog">Browse the catalog ↓</a>
+          <a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/docs/choosing.md">Selection guide ↗</a><a href="#studies">Research</a>
         </nav>
       </div>
       <img class="mascot" src="./astronaut.webp" width="420" height="315" alt="The Tokenonaut astronaut considering a question.">
     </section>
-    <section id="catalog">
-      <h2>Catalog</h2>
-      <p>Explore all 185 solutions in the November 29 Sandbox Atlas. Open a card’s Atlas test results for the workload, timings and any recorded failure. <a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/docs/atlas-coverage.md">How to read the outcomes</a></p>
-      <p><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md">Open the Markdown catalog</a> · <a href="https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=resource.md">Suggest a resource</a></p>
-      <noscript><p>Use the Markdown catalog to browse every category, check source status, and find documented setup instructions.</p></noscript>
-      <p id="catalog-status" role="status"></p>
-      <form id="filters" hidden aria-label="Filter the catalog">
-        <label>Search <input name="q" type="search" placeholder="Name or description"></label>
-        <label>Category <select name="category"><option value="">All categories</option></select></label>
-        <label>Atlas outcome <select name="outcome"><option value="">All outcomes</option></select></label>
-        <div id="metadata-filters"></div>
-        <button type="reset">Clear filters</button>
-      </form>
-      <p id="empty-results" hidden>No resources match these filters. Clear a filter or try a shorter search.</p>
-      <ul id="results" class="results" aria-label="Matching resources"></ul>
+    <section id="catalog" aria-labelledby="finder-title">
+      <div class="section-head">
+        <div><h2 id="finder-title">Sandbox catalog</h2>
+          <p>Find an execution environment by workload, host or project name.</p></div>
+        <a class="quiet-link" href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/CATALOG.md">Markdown directory ↗</a>
+      </div>
+      <noscript><p>Browse all results in the Markdown directory above.</p></noscript>
+      <div class="finder" id="finder" hidden>
+        <form id="filters" aria-label="Filter the catalog">
+          <div class="search-box">
+            <span class="lens" aria-hidden="true"></span>
+            <label class="sr-only" for="catalog-query">Search sandboxes</label>
+            <input id="catalog-query" name="q" type="search" autocomplete="off" placeholder="Search projects, workloads or hosts">
+          </div>
+          <details id="refine" class="refine">
+            <summary>Filters</summary>
+            <div class="filter-body">
+              <label>Category<select name="category"><option value="">All categories</option></select></label>
+              <label>Atlas outcome<select name="outcome"><option value="">All outcomes</option></select></label>
+              <details id="requirements"><summary>Technical requirements</summary><div id="metadata-filters"></div></details>
+              <button type="reset" class="text-btn">Clear filters</button>
+            </div>
+          </details>
+        </form>
+        <div class="catalog-body">
+          <div id="active-filters" aria-label="Active filters"></div>
+          <div class="results-bar">
+            <h3 id="catalog-status" role="status" aria-live="polite"></h3>
+            <span id="order-label"></span>
+          </div>
+          <div id="comparison" hidden>
+            <div class="compare-head"><h4>Compare sandboxes <span id="compare-count" aria-live="polite"></span></h4><button type="button" class="text-btn" id="clear-compare">Clear selection</button></div>
+            <div id="compare-picks" aria-label="Selected sandboxes"></div>
+            <details id="compare-detail"><summary>Compare requirements and results</summary><div id="compare-output" role="region" aria-label="Comparison table" tabindex="0"></div></details>
+          </div>
+          <div id="empty-results" hidden><h4>No matching sandboxes</h4><p>Remove a filter or try a shorter search.</p><button id="empty-reset" type="button" class="subtle-btn">Clear search and filters</button></div>
+          <ul id="results" class="results" aria-label="Matching resources"></ul>
+          <nav id="pagination" aria-label="Results pages" hidden>
+            <button type="button" id="previous-page" class="subtle-btn">← Previous</button>
+            <span id="page-label"></span><button type="button" id="next-page" class="subtle-btn">Next →</button>
+          </nav>
+        </div>
+      </div>
+      <p id="catalog-error" role="status"></p>
+      <div class="catalog-foot"><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/docs/atlas-coverage.md">About the atlas outcomes</a><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=resource.md">Suggest a resource ↗</a></div>
     </section>
     <section class="feature" aria-labelledby="startup">
       <div><p class="meta">Historical measurements</p><h2 id="startup">When does startup end?</h2>
@@ -72,6 +103,6 @@
       <nav aria-label="Contribution options"><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=resource.md">Suggest a resource</a><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=correction.md">Report a correction</a><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/issues/new?template=experiment.md">Share an experiment</a></nav>
     </section>
   </main>
-  <footer><a href="https://tokenonaut.com">Tokenonaut Research</a><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/LICENSE.md">License</a></footer>
+  <footer><a href="https://tokenonaut.com">Tokenonaut Research</a><span>Exploring the limits of AI infrastructure.</span><a href="https://github.com/tokenonaut/awesome-agent-sandboxes/blob/main/LICENSE.md">License</a></footer>
 </body>
 </html>
