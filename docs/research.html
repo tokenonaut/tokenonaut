@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Concurrent requests on one GPU | Tokenonaut Lab</title>
+  <meta name="description" content="A proposed study of request concurrency, time to first token and aggregate output throughput. Share the workload you would like to see tested.">
+  <link rel="icon" href="assets/tokenonaut.jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap bar"><a class="wordmark" href="index.html">Tokenonaut<span aria-hidden="true">_</span></a>
+    <nav aria-label="Main"><a href="research.html" aria-current="page">Research</a><a href="https://github.com/tokenonaut">GitHub ↗</a></nav>
+  </header>
+  <main class="wrap study" id="main">
+    <p class="eyebrow">Tokenonaut Lab / Proposed study</p>
+    <h1>Concurrent requests <em>on one GPU.</em></h1>
+    <p class="intro">Can one GPU serve more tokens per second while keeping the wait for the first token short enough for an interactive user?</p>
+    <section class="band"><h2>The comparison</h2><div><p>Start with one active request. Then serve overlapping requests using the same prompts, input lengths and output limit. Keep the GPU, model revision, serving engine and cache settings fixed across runs.</p>
+      <p>The hardware and serving stack are still open. This is the study design. Measurements will follow once the setup is fixed.</p></div></section>
+    <section class="band"><h2>What we’ll measure</h2><dl>
+      <dt>Time to first token</dt><dd>Milliseconds from sending the request to receiving its first generated token. Report the median and p95 across completed requests.</dd>
+      <dt>Output throughput</dt><dd>Total generated tokens across completed requests divided by elapsed wall-clock seconds for the run. Record errors and timeouts alongside the rate.</dd>
+    </dl></section>
+    <section class="band"><h2>Suggest a workload</h2><div><p>Which input length, output length and number of simultaneous users resemble your service? Include your latency target if you have one.</p>
+      <a class="button" href="https://github.com/tokenonaut/tokenonaut/issues">Share a workload on GitHub <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="wrap bar"><a href="index.html">Tokenonaut Lab</a><nav aria-label="Channels"><a href="https://x.com/tokenonaut">X</a><a href="https://t.me/tokenonaut">Telegram</a><a href="https://github.com/tokenonaut">GitHub</a></nav></footer>
+</body>
+</html>
